@@ -1,0 +1,63 @@
+@import "tailwindcss";
+@source "../../templates/**/*.html";
+
+@theme {
+  --font-display: "Nunito", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Nunito", ui-sans-serif, system-ui, sans-serif;
+
+  --color-teal: #1d8580;
+  --color-teal-dark: #166964;
+  --color-teal-deep: #0f4f4c;
+  --color-mint: #e8f6f5;
+  --color-lime: #8cc63f;
+  --color-orange: #f08a24;
+  --color-cream: #fffbf5;
+  --color-cream-soft: #fff9ee;
+  --color-ink: #1a1f2c;
+  --color-muted: #5b6472;
+  --color-navy: #0d1721;
+  --color-gold: #c9a227;
+
+  --shadow-soft: 0 10px 30px rgba(15, 40, 40, 0.06);
+  --radius-4xl: 2rem;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-white font-body text-ink antialiased;
+  }
+}
+
+@layer components {
+  .container-site {
+    @apply mx-auto w-full max-w-[1200px] px-8;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-teal px-7 py-3.5 text-sm font-bold text-white transition hover:bg-teal-dark;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border-2 border-teal px-7 py-3.5 text-sm font-bold text-teal transition hover:bg-teal hover:text-white;
+  }
+
+  .btn-white {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm font-bold text-teal transition hover:bg-cream;
+  }
+
+  .btn-ghost-white {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border-2 border-white px-7 py-3.5 text-sm font-bold text-white transition hover:bg-white/10;
+  }
+
+  .section-label {
+    @apply text-xs font-extrabold uppercase tracking-[0.18em];
+  }
+
+  .card-soft {
+    @apply rounded-2xl bg-white shadow-[0_10px_30px_rgba(15,40,40,0.06)];
+  }
+}

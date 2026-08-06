@@ -1,0 +1,13 @@
+{
+  "name": "school",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build:css": "./bin/tailwindcss -i ./static/src/input.css -o ./static/css/output.css --minify",
+    "watch:css": "./bin/tailwindcss -i ./static/src/input.css -o ./static/css/output.css --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

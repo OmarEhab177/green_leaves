@@ -1,0 +1,141 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}About Us | Green Leaves International School{% endblock %}
+
+{% block content %}
+{% include "partials/page_hero.html" with title="About Green Leaves" subtitle="Discover our story, values, and commitment to providing exceptional early childhood education." bg_class="bg-teal" %}
+
+{# Our story #}
+<section class="bg-white py-20">
+  <div class="container-site grid grid-cols-2 items-center gap-14">
+    <div>
+      <p class="section-label mb-3 text-orange">Our Story</p>
+      <h2 class="mb-6 text-4xl font-black tracking-tight text-ink">
+        A Legacy of <span class="text-teal">Excellence Since 2008</span>
+      </h2>
+      <div class="space-y-4 text-base leading-relaxed text-muted">
+        <p>
+          Green Leaves International School was founded to give Jeddah families a safe, loving place where young
+          children can learn, grow, and thrive.
+        </p>
+        <p>
+          Licensed by the Ministry of Education, we combine international early-learning programs with Arabic,
+          Quran, and strong values education — preparing children for a confident next step.
+        </p>
+        <p>
+          For more than 18 years, our teachers and leadership have focused on small classes, warm relationships,
+          and a curriculum that builds literacy, numeracy, character, and joy.
+        </p>
+      </div>
+    </div>
+    <div class="grid grid-cols-2 gap-4">
+      <img src="{% static 'figma/images/image-015.png' %}" alt="Children creating art" class="h-[220px] w-full rounded-2xl object-cover" width="280" height="220">
+      <img src="{% static 'figma/images/image-003.jpg' %}" alt="Child reading in classroom" class="mt-8 h-[220px] w-full rounded-2xl object-cover" width="280" height="220">
+      <img src="{% static 'figma/images/image-009.jpg' %}" alt="Hands-on learning" class="h-[220px] w-full rounded-2xl object-cover" width="280" height="220">
+      <img src="{% static 'figma/images/image-005.jpg' %}" alt="Outdoor school activity" class="-mt-8 h-[220px] w-full rounded-2xl object-cover" width="280" height="220">
+    </div>
+  </div>
+</section>
+
+{# Vision & mission #}
+<section class="bg-[#f7f8fa] py-20">
+  <div class="container-site grid grid-cols-2 gap-6">
+    <article class="card-soft p-8">
+      <div class="mb-5 inline-flex size-14 items-center justify-center rounded-full bg-mint">
+        <img src="{% static 'figma/icons/icon-027.svg' %}" alt="" class="size-7" width="28" height="28">
+      </div>
+      <h3 class="mb-3 text-2xl font-extrabold text-ink">Our Vision</h3>
+      <p class="text-base leading-relaxed text-muted">
+        To be a trusted early childhood school where every child feels loved, inspired, and ready for lifelong learning —
+        rooted in strong values and international standards.
+      </p>
+    </article>
+    <article class="card-soft p-8">
+      <div class="mb-5 inline-flex size-14 items-center justify-center rounded-full bg-[#fff4ea]">
+        <img src="{% static 'figma/icons/icon-005.svg' %}" alt="" class="size-7" width="28" height="28">
+      </div>
+      <h3 class="mb-3 text-2xl font-extrabold text-ink">Our Mission</h3>
+      <p class="text-base leading-relaxed text-muted">
+        To provide high-quality education, dedicated care, and a safe friendly atmosphere that develops children’s minds,
+        character, language, and confidence through experience and play.
+      </p>
+    </article>
+  </div>
+</section>
+
+{# Core values #}
+<section class="bg-white py-20">
+  <div class="container-site">
+    <div class="mb-12 text-center">
+      <p class="section-label mb-3 text-orange">What We Stand For</p>
+      <h2 class="text-4xl font-black tracking-tight text-ink">
+        Our Core <span class="text-orange">Values</span>
+      </h2>
+    </div>
+    <div class="grid grid-cols-3 gap-5">
+      {% for value in core_values %}
+      <article class="card-soft p-7">
+        <div class="mb-4 inline-flex size-12 items-center justify-center rounded-2xl {{ value.color }}">
+          <img src="{% static 'figma/icons/icon-025.svg' %}" alt="" class="size-6" width="24" height="24">
+        </div>
+        <h3 class="mb-2 text-xl font-extrabold text-ink">{{ value.title }}</h3>
+        <p class="text-sm leading-relaxed text-muted">{{ value.text }}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{# Director message #}
+<section class="bg-cream-soft py-20">
+  <div class="container-site grid grid-cols-2 items-center gap-14">
+    <div class="relative mx-auto w-full max-w-md">
+      <img src="{% static 'figma/images/image-008.png' %}" alt="Khulood Al-Fadli, Founder and Director" class="h-[520px] w-full rounded-[32px] object-cover object-top shadow-soft" width="420" height="520">
+      <div class="absolute bottom-6 left-1/2 w-[85%] -translate-x-1/2 rounded-2xl bg-white px-5 py-4 text-center shadow-soft">
+        <p class="font-extrabold text-ink">Khulood Al-Fadli</p>
+        <p class="text-sm font-bold text-teal">Founder &amp; Director</p>
+      </div>
+    </div>
+    <div>
+      <p class="section-label mb-3 text-orange">Message from the Director</p>
+      <h2 class="mb-6 text-4xl font-black tracking-tight text-ink">
+        Welcome to Our <span class="text-orange">School Family</span>
+      </h2>
+      <div class="space-y-4 text-base leading-relaxed text-muted">
+        <p>
+          It is our honor to welcome you and your precious children to Green Leaves International School.
+          We aim to provide high quality education, special care, dedicated staff, and a safe friendly atmosphere.
+        </p>
+        <p>
+          We offer a balanced international education that includes Your Baby Can Read and the well-known curriculum
+          Scott Foresman &amp; Harcourt, alongside Arabic and Quran classes.
+        </p>
+        <p>
+          We focus on values and morals that help children become good members of their family first, then their community —
+          with particular attention to etiquette and character.
+        </p>
+      </div>
+      <p class="mt-8 text-base font-extrabold text-orange">
+        Yours sincerely,<br>
+        Khulood Al-Fadli<br>
+        <span class="text-sm font-bold text-teal">Owner &amp; Director</span>
+      </p>
+    </div>
+  </div>
+</section>
+
+{# Join CTA #}
+<section class="bg-teal-deep">
+  <div class="container-site py-16 text-center">
+    <h2 class="mb-3 text-3xl font-black text-white">Join the Green Leaves Family</h2>
+    <p class="mb-8 text-base text-white/85">Limited seats available for the 2026-2027 academic year.</p>
+    <div class="flex items-center justify-center gap-4">
+      <a href="{% url 'pages:admissions' %}" class="inline-flex items-center justify-center rounded-full bg-orange px-7 py-3.5 text-sm font-bold text-white hover:brightness-110">Apply Now</a>
+      <a href="{% url 'pages:contact' %}" class="btn-ghost-white">Schedule a Tour</a>
+    </div>
+  </div>
+</section>
+
+{% include "partials/cta_banner.html" %}
+{% endblock %}

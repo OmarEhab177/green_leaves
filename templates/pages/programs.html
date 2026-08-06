@@ -1,0 +1,111 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Programs | Green Leaves International School{% endblock %}
+
+{% block content %}
+{% include "partials/page_hero.html" with title="Our Programs" subtitle="Age-appropriate programs designed to nurture every stage of your child's development." bg_class="bg-lime" %}
+
+{% for program in programs %}
+<section class="{% cycle 'bg-white' 'bg-[#f7f8fa]' %} py-20">
+  <div class="container-site grid grid-cols-2 items-center gap-14">
+    {% if forloop.counter|divisibleby:2 %}
+    <div>
+      <img src="{% static program.image %}" alt="{{ program.name }} classroom moments" class="h-[420px] w-full rounded-[32px] object-cover shadow-soft" width="560" height="420">
+    </div>
+    <div>
+      <p class="section-label mb-3 {{ program.accent }}">{{ program.name }}</p>
+      <h2 class="mb-2 text-4xl font-black tracking-tight text-ink">{{ program.name }}</h2>
+      <p class="mb-4 text-lg font-extrabold {{ program.accent }}">{{ program.ages }}</p>
+      <p class="mb-8 text-base leading-relaxed text-muted">{{ program.blurb }}</p>
+      <ul class="space-y-3">
+        {% for point in program.points %}
+        <li class="flex items-start gap-3 text-sm font-bold text-ink">
+          <span class="mt-0.5 inline-flex size-6 shrink-0 items-center justify-center rounded-full {{ program.bg }}">
+            <img src="{% static 'figma/icons/icon-040.svg' %}" alt="" class="size-3.5" width="14" height="14">
+          </span>
+          {{ point }}
+        </li>
+        {% endfor %}
+      </ul>
+      <a href="{% url 'pages:admissions' %}" class="btn-primary mt-8">Apply for {{ program.name }}</a>
+    </div>
+    {% else %}
+    <div>
+      <p class="section-label mb-3 {{ program.accent }}">{{ program.name }}</p>
+      <h2 class="mb-2 text-4xl font-black tracking-tight text-ink">{{ program.name }}</h2>
+      <p class="mb-4 text-lg font-extrabold {{ program.accent }}">{{ program.ages }}</p>
+      <p class="mb-8 text-base leading-relaxed text-muted">{{ program.blurb }}</p>
+      <ul class="space-y-3">
+        {% for point in program.points %}
+        <li class="flex items-start gap-3 text-sm font-bold text-ink">
+          <span class="mt-0.5 inline-flex size-6 shrink-0 items-center justify-center rounded-full {{ program.bg }}">
+            <img src="{% static 'figma/icons/icon-040.svg' %}" alt="" class="size-3.5" width="14" height="14">
+          </span>
+          {{ point }}
+        </li>
+        {% endfor %}
+      </ul>
+      <a href="{% url 'pages:admissions' %}" class="btn-primary mt-8">Apply for {{ program.name }}</a>
+    </div>
+    <div>
+      <img src="{% static program.image %}" alt="{{ program.name }} classroom moments" class="h-[420px] w-full rounded-[32px] object-cover shadow-soft" width="560" height="420">
+    </div>
+    {% endif %}
+  </div>
+</section>
+{% endfor %}
+
+<section class="bg-[#f7f8fa] py-20">
+  <div class="container-site">
+    <div class="mb-12 text-center">
+      <p class="section-label mb-3 text-teal">Learning Areas</p>
+      <h2 class="mb-4 text-4xl font-black tracking-tight text-ink">Our Curriculum Covers Every Domain</h2>
+      <p class="mx-auto max-w-2xl text-base text-muted">A balanced program that grows language, math, creativity, faith, and social confidence.</p>
+    </div>
+    <div class="grid grid-cols-4 gap-5">
+      {% for area in learning_areas %}
+      <article class="card-soft p-6">
+        <div class="mb-4 inline-flex size-12 items-center justify-center rounded-2xl {{ area.color }}">
+          <img src="{% static 'figma/icons/icon-029.svg' %}" alt="" class="size-6" width="24" height="24">
+        </div>
+        <h3 class="mb-2 text-lg font-extrabold text-ink">{{ area.title }}</h3>
+        <p class="text-sm leading-relaxed text-muted">{{ area.text }}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="bg-white py-20">
+  <div class="container-site max-w-3xl">
+    <div class="mb-12 text-center">
+      <p class="section-label mb-3 text-orange">A Day at Green Leaves</p>
+      <h2 class="text-4xl font-black tracking-tight text-ink">Typical Daily Schedule</h2>
+    </div>
+    <ol class="space-y-4">
+      {% for item in daily_schedule %}
+      <li class="card-soft flex items-start gap-5 px-6 py-5">
+        <span class="min-w-[88px] text-sm font-extrabold text-teal">{{ item.time }}</span>
+        <div>
+          <h3 class="mb-1 text-base font-extrabold text-ink">{{ item.title }}</h3>
+          <p class="text-sm text-muted">{{ item.text }}</p>
+        </div>
+      </li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="bg-lime">
+  <div class="container-site flex items-center justify-between gap-10 py-14">
+    <h2 class="text-3xl font-black text-white">Ready to Enroll Your Child?</h2>
+    <a href="{% url 'pages:admissions' %}" class="btn-white">
+      Apply Now
+      <img src="{% static 'figma/icons/icon-016.svg' %}" alt="" class="size-3" width="12" height="12">
+    </a>
+  </div>
+</section>
+
+{% include "partials/cta_banner.html" %}
+{% endblock %}

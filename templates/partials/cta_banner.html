@@ -1,0 +1,12 @@
+<section class="bg-teal">
+  <div class="container-site flex items-center justify-between gap-10 py-14">
+    <div>
+      <h2 class="mb-2 text-3xl font-black text-white">{{ heading|default:"Give Your Child the Best Start" }}</h2>
+      <p class="text-base text-white/85">{{ subtext|default:"Enroll now for the 2026-2027 academic year. Limited seats available." }}</p>
+    </div>
+    <div class="flex items-center gap-4">
+      <a href="{% url 'pages:admissions' %}" class="btn-white">Apply Now</a>
+      <a href="{% url 'pages:contact' %}" class="btn-ghost-white">Schedule a Tour</a>
+    </div>
+  </div>
+</section>

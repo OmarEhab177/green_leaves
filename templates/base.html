@@ -1,0 +1,65 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Green Leaves International School{% endblock %}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  {% if use_tailwind_cdn %}
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Nunito', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+            body: ['Nunito', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            teal: { DEFAULT: '#1d8580', dark: '#166964', deep: '#0f4f4c' },
+            mint: '#e8f6f5',
+            lime: { DEFAULT: '#8cc63f' },
+            orange: { DEFAULT: '#f08a24' },
+            cream: { DEFAULT: '#fffbf5', soft: '#fff9ee' },
+            ink: '#1a1f2c',
+            muted: '#5b6472',
+            navy: '#0d1721',
+            gold: '#c9a227',
+          },
+          maxWidth: {
+            site: '1200px',
+          },
+          boxShadow: {
+            soft: '0 10px 30px rgba(15,40,40,0.06)',
+          },
+        },
+      },
+    };
+  </script>
+  <style type="text/tailwindcss">
+    @layer components {
+      .container-site { @apply mx-auto w-full max-w-site px-8; }
+      .btn-primary { @apply inline-flex items-center justify-center gap-2 rounded-full bg-teal px-7 py-3.5 text-sm font-bold text-white transition hover:bg-teal-dark; }
+      .btn-outline { @apply inline-flex items-center justify-center gap-2 rounded-full border-2 border-teal px-7 py-3.5 text-sm font-bold text-teal transition hover:bg-teal hover:text-white; }
+      .btn-white { @apply inline-flex items-center justify-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm font-bold text-teal transition hover:bg-cream; }
+      .btn-ghost-white { @apply inline-flex items-center justify-center gap-2 rounded-full border-2 border-white px-7 py-3.5 text-sm font-bold text-white transition hover:bg-white/10; }
+      .section-label { @apply text-xs font-extrabold uppercase tracking-[0.18em]; }
+      .card-soft { @apply rounded-2xl bg-white shadow-soft; }
+    }
+  </style>
+  {% else %}
+  <link rel="stylesheet" href="{% static 'css/output.css' %}">
+  {% endif %}
+  {% block extra_head %}{% endblock %}
+</head>
+<body class="min-w-[1280px] font-body text-ink antialiased">
+  {% include "partials/header.html" %}
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+  {% include "partials/footer.html" %}
+</body>
+</html>

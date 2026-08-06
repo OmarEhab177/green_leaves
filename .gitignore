@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+
+# Env / secrets
+.env
+.env.*
+
+# Node
+node_modules/
+package-lock.json
+
+# Tailwind standalone CLI (~120MB) — download with:
+# curl -fsSL -L -o bin/tailwindcss https://github.com/tailwindlabs/tailwindcss/releases/download/v4.1.11/tailwindcss-linux-x64 && chmod +x bin/tailwindcss
+bin/tailwindcss
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store

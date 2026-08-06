@@ -1,0 +1,76 @@
+{% load static %}
+<footer class="bg-navy text-white">
+  <div class="container-site grid grid-cols-4 gap-10 py-16">
+    <div>
+      <div class="mb-5 flex items-center gap-3">
+        <img src="{% static 'figma/images/image-002.png' %}" alt="Green Leaves International School" class="size-14 object-contain" width="56" height="56">
+        <span class="text-base font-extrabold leading-snug">Green Leaves<br>International School</span>
+      </div>
+      <p class="mb-6 text-sm leading-relaxed text-white/70">
+        A safe, loving place for children to learn, grow, and thrive. Licensed by the Ministry of Education since 2008.
+      </p>
+      <div class="flex items-center gap-3">
+        <a href="#" class="inline-flex size-10 items-center justify-center rounded-full bg-white/10 hover:bg-teal" aria-label="Instagram">
+          <img src="{% static 'figma/icons/icon-012.svg' %}" alt="" class="size-4 brightness-0 invert" width="16" height="16">
+        </a>
+        <a href="#" class="inline-flex size-10 items-center justify-center rounded-full bg-white/10 hover:bg-teal" aria-label="YouTube">
+          <img src="{% static 'figma/icons/icon-013.svg' %}" alt="" class="size-4 brightness-0 invert" width="16" height="16">
+        </a>
+      </div>
+    </div>
+
+    <div>
+      <h3 class="mb-5 text-sm font-extrabold uppercase tracking-wider text-gold">Quick Links</h3>
+      <ul class="space-y-3 text-sm text-white/80">
+        <li><a class="hover:text-white" href="{% url 'pages:home' %}">Home</a></li>
+        <li><a class="hover:text-white" href="{% url 'pages:about' %}">About Us</a></li>
+        <li><a class="hover:text-white" href="{% url 'pages:programs' %}">Programs</a></li>
+        <li><a class="hover:text-white" href="{% url 'pages:admissions' %}">Admissions</a></li>
+        <li><a class="hover:text-white" href="{% url 'pages:contact' %}">Contact</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h3 class="mb-5 text-sm font-extrabold uppercase tracking-wider text-gold">Our Programs</h3>
+      <ul class="space-y-3 text-sm text-white/80">
+        <li><a class="hover:text-white" href="{% url 'pages:programs' %}">Nursery</a></li>
+        <li><a class="hover:text-white" href="{% url 'pages:programs' %}">KG 1</a></li>
+        <li><a class="hover:text-white" href="{% url 'pages:programs' %}">KG 2</a></li>
+        <li><a class="hover:text-white" href="{% url 'pages:programs' %}">KG 3</a></li>
+      </ul>
+      <a href="{% url 'pages:admissions' %}" class="mt-6 inline-flex items-center gap-2 text-sm font-bold text-gold hover:text-white">
+        Admissions
+        <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+
+    <div>
+      <h3 class="mb-5 text-sm font-extrabold uppercase tracking-wider text-gold">Contact Us</h3>
+      <ul class="space-y-4 text-sm text-white/80">
+        <li class="flex items-start gap-3">
+          <img src="{% static 'figma/icons/icon-027.svg' %}" alt="" class="mt-0.5 size-4 brightness-0 invert" width="16" height="16">
+          <span>Jeddah, Saudi Arabia</span>
+        </li>
+        <li class="flex items-start gap-3">
+          <img src="{% static 'figma/icons/icon-008.svg' %}" alt="" class="mt-0.5 size-4 brightness-0 invert" width="16" height="16">
+          <a href="tel:+966505340002" class="hover:text-white">+966 50 534 0002</a>
+        </li>
+        <li class="flex items-start gap-3">
+          <img src="{% static 'figma/icons/icon-011.svg' %}" alt="" class="mt-0.5 size-4 brightness-0 invert" width="16" height="16">
+          <a href="mailto:Green.Leaves661@gmail.com" class="hover:text-white">Green.Leaves661@gmail.com</a>
+        </li>
+      </ul>
+      <div class="mt-6">
+        <h4 class="mb-2 text-sm font-bold text-white">Office Hours</h4>
+        <p class="text-sm text-white/70">Sunday – Thursday / 8:00 AM – 3:00 PM</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="border-t border-white/10">
+    <div class="container-site flex items-center justify-between py-5 text-xs text-white/50">
+      <p>© {% now "Y" %} Green Leaves International School. All rights reserved.</p>
+      <p>Licensed by the Ministry of Education · CR information available on request</p>
+    </div>
+  </div>
+</footer>

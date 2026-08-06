@@ -1,0 +1,171 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Contact | Green Leaves International School{% endblock %}
+
+{% block content %}
+{% include "partials/page_hero.html" with title="Contact" subtitle="We would love to hear from you. Reach out to schedule a visit or ask any questions." bg_class="bg-teal" %}
+
+{# Contact cards #}
+<section class="relative z-10 -mt-10 bg-transparent pb-6">
+  <div class="container-site grid grid-cols-4 gap-5">
+    <article class="card-soft p-6">
+      <div class="mb-4 inline-flex size-12 items-center justify-center rounded-full bg-mint">
+        <img src="{% static 'figma/icons/icon-027.svg' %}" alt="" class="size-5" width="20" height="20">
+      </div>
+      <h3 class="mb-2 text-lg font-extrabold text-ink">Visit Us</h3>
+      <p class="mb-4 text-sm text-muted">Jeddah, Saudi Arabia</p>
+      <a href="https://maps.google.com/?q=Jeddah+Saudi+Arabia" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-sm font-extrabold text-teal hover:underline">
+        Get Directions
+        <img src="{% static 'figma/icons/icon-016.svg' %}" alt="" class="size-3" width="12" height="12">
+      </a>
+    </article>
+    <article class="card-soft p-6">
+      <div class="mb-4 inline-flex size-12 items-center justify-center rounded-full bg-[#fff4ea]">
+        <img src="{% static 'figma/icons/icon-008.svg' %}" alt="" class="size-5" width="20" height="20">
+      </div>
+      <h3 class="mb-2 text-lg font-extrabold text-ink">Call Us</h3>
+      <p class="mb-4 text-sm text-muted">+966 50 534 0002</p>
+      <a href="tel:+966505340002" class="inline-flex items-center gap-2 text-sm font-extrabold text-orange hover:underline">
+        Call Now
+        <img src="{% static 'figma/icons/icon-016.svg' %}" alt="" class="size-3" width="12" height="12">
+      </a>
+    </article>
+    <article class="card-soft p-6">
+      <div class="mb-4 inline-flex size-12 items-center justify-center rounded-full bg-[#f4faea]">
+        <img src="{% static 'figma/icons/icon-011.svg' %}" alt="" class="size-5" width="20" height="20">
+      </div>
+      <h3 class="mb-2 text-lg font-extrabold text-ink">Email Us</h3>
+      <p class="mb-4 text-sm text-muted">Green.Leaves661@gmail.com</p>
+      <a href="mailto:Green.Leaves661@gmail.com" class="inline-flex items-center gap-2 text-sm font-extrabold text-lime hover:underline">
+        Send Email
+        <img src="{% static 'figma/icons/icon-016.svg' %}" alt="" class="size-3" width="12" height="12">
+      </a>
+    </article>
+    <article class="card-soft p-6">
+      <div class="mb-4 inline-flex size-12 items-center justify-center rounded-full bg-[#fffbeb]">
+        <img src="{% static 'figma/icons/icon-020.svg' %}" alt="" class="size-5" width="20" height="20">
+      </div>
+      <h3 class="mb-2 text-lg font-extrabold text-ink">Office Hours</h3>
+      <p class="mb-4 text-sm text-muted">Sun – Thu / 8:00 AM – 3:00 PM</p>
+      <a href="{% url 'pages:admissions' %}" class="inline-flex items-center gap-2 text-sm font-extrabold text-[#c99a00] hover:underline">
+        Schedule Visit
+        <img src="{% static 'figma/icons/icon-016.svg' %}" alt="" class="size-3" width="12" height="12">
+      </a>
+    </article>
+  </div>
+</section>
+
+{# Map + quick actions #}
+<section class="bg-white py-16">
+  <div class="container-site grid grid-cols-3 gap-6">
+    <div class="relative col-span-2 overflow-hidden rounded-[28px] bg-[#dceefc] shadow-soft">
+      <iframe
+        title="Green Leaves location map"
+        class="h-[420px] w-full border-0"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        src="https://maps.google.com/maps?q=Jeddah%20Saudi%20Arabia&t=&z=13&ie=UTF8&iwloc=&output=embed">
+      </iframe>
+      <a href="https://maps.google.com/?q=Jeddah+Saudi+Arabia" target="_blank" rel="noopener" class="absolute left-4 top-4 rounded-full bg-white px-4 py-2 text-sm font-extrabold text-teal shadow-soft hover:bg-cream">
+        Open in Maps
+      </a>
+    </div>
+
+    <div class="space-y-5">
+      <article class="card-soft p-6">
+        <h3 class="mb-4 text-lg font-extrabold text-ink">Quick Actions</h3>
+        <ul class="space-y-3">
+          <li>
+            <a href="{% url 'pages:admissions' %}#application-form" class="flex items-center justify-between rounded-xl bg-[#f7f8fa] px-4 py-3 text-sm font-bold text-ink hover:bg-mint">
+              Apply Online
+              <img src="{% static 'figma/icons/icon-016.svg' %}" alt="" class="size-3" width="12" height="12">
+            </a>
+          </li>
+          <li>
+            <a href="{% url 'pages:admissions' %}" class="flex items-center justify-between rounded-xl bg-[#f7f8fa] px-4 py-3 text-sm font-bold text-ink hover:bg-mint">
+              Schedule a Tour
+              <img src="{% static 'figma/icons/icon-016.svg' %}" alt="" class="size-3" width="12" height="12">
+            </a>
+          </li>
+          <li>
+            <a href="{% url 'pages:admissions' %}" class="flex items-center justify-between rounded-xl bg-[#f7f8fa] px-4 py-3 text-sm font-bold text-ink hover:bg-mint">
+              Fee Information
+              <img src="{% static 'figma/icons/icon-016.svg' %}" alt="" class="size-3" width="12" height="12">
+            </a>
+          </li>
+        </ul>
+      </article>
+      <article class="card-soft p-6">
+        <h3 class="mb-4 text-lg font-extrabold text-ink">Follow Us</h3>
+        <div class="flex flex-col gap-3">
+          <a href="#" class="inline-flex items-center justify-center rounded-full bg-gradient-to-r from-[#f58529] via-[#dd2a7b] to-[#8134af] px-5 py-3 text-sm font-bold text-white">Instagram</a>
+          <a href="#" class="inline-flex items-center justify-center rounded-full bg-[#ff0000] px-5 py-3 text-sm font-bold text-white">YouTube</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+{# Inquiry / next steps #}
+<section class="bg-[#f7f8fa] py-20">
+  <div class="container-site grid grid-cols-2 items-start gap-12">
+    <div>
+      <p class="section-label mb-3 text-teal">Get in Touch</p>
+      <h2 class="mb-4 text-4xl font-black tracking-tight text-ink">
+        Have Questions? <span class="text-teal">We’re Here to Help</span>
+      </h2>
+      <p class="mb-8 text-base leading-relaxed text-muted">
+        Whether you’re ready to apply, want a school tour, or need fee details — our team is happy to help families
+        find the right program for their child.
+      </p>
+      <ul class="space-y-4 text-sm">
+        <li class="flex items-center gap-3">
+          <span class="inline-flex size-10 items-center justify-center rounded-full bg-white shadow-soft">
+            <img src="{% static 'figma/icons/icon-008.svg' %}" alt="" class="size-4" width="16" height="16">
+          </span>
+          <a href="tel:+966505340002" class="font-bold text-ink hover:text-teal">+966 50 534 0002</a>
+        </li>
+        <li class="flex items-center gap-3">
+          <span class="inline-flex size-10 items-center justify-center rounded-full bg-white shadow-soft">
+            <img src="{% static 'figma/icons/icon-011.svg' %}" alt="" class="size-4" width="16" height="16">
+          </span>
+          <a href="mailto:Green.Leaves661@gmail.com" class="font-bold text-ink hover:text-teal">Green.Leaves661@gmail.com</a>
+        </li>
+        <li class="flex items-center gap-3">
+          <span class="inline-flex size-10 items-center justify-center rounded-full bg-white shadow-soft">
+            <img src="{% static 'figma/icons/icon-027.svg' %}" alt="" class="size-4" width="16" height="16">
+          </span>
+          <span class="font-bold text-ink">Jeddah, Saudi Arabia</span>
+        </li>
+      </ul>
+    </div>
+
+    <aside class="card-soft p-8">
+      <h3 class="mb-6 text-2xl font-extrabold text-ink">Ready to Take the Next Step?</h3>
+      <div class="space-y-3">
+        <a href="{% url 'pages:admissions' %}#application-form" class="btn-primary w-full">Apply Online Now</a>
+        <a href="{% url 'pages:admissions' %}" class="inline-flex w-full items-center justify-center gap-2 rounded-full border-2 border-orange px-7 py-3.5 text-sm font-bold text-orange transition hover:bg-orange hover:text-white">
+          Schedule a School Tour
+        </a>
+        <a href="{% url 'pages:admissions' %}" class="btn-outline w-full">View Fee Structure</a>
+      </div>
+      <p class="mt-6 text-center text-xs text-muted">
+        Licensed by Ministry of Education · CR: 4030487131
+      </p>
+    </aside>
+  </div>
+</section>
+
+{# Gallery strip #}
+<section class="bg-white py-16">
+  <div class="container-site grid grid-cols-4 gap-4">
+    <img src="{% static 'figma/images/image-010.jpg' %}" alt="Creative classroom activity" class="h-48 w-full rounded-2xl object-cover" width="280" height="192">
+    <img src="{% static 'figma/images/image-003.jpg' %}" alt="Reading corner" class="h-48 w-full rounded-2xl object-cover" width="280" height="192">
+    <img src="{% static 'figma/images/image-001.jpg' %}" alt="Focused learning" class="h-48 w-full rounded-2xl object-cover" width="280" height="192">
+    <img src="{% static 'figma/images/image-006.jpg' %}" alt="Happy learner" class="h-48 w-full rounded-2xl object-cover" width="280" height="192">
+  </div>
+</section>
+
+{% include "partials/cta_banner.html" %}
+{% endblock %}
