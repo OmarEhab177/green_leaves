@@ -20,6 +20,14 @@
 
   --shadow-soft: 0 10px 30px rgba(15, 40, 40, 0.06);
   --radius-4xl: 2rem;
+
+  --text-display: clamp(2.05rem, 1.15rem + 4.2vw, 3.375rem);
+  --text-display--line-height: 1.12;
+  --text-section: clamp(1.7rem, 1.15rem + 2.1vw, 2.25rem);
+  --text-section--line-height: 1.16;
+  --text-lead: clamp(1.45rem, 1.15rem + 1.15vw, 1.875rem);
+  --text-lead--line-height: 1.25;
+  --spacing-section: clamp(3.25rem, 2rem + 4vw, 6rem);
 }
 
 @layer base {
@@ -29,28 +37,76 @@
 
   body {
     @apply bg-white font-body text-ink antialiased;
+    font-size: clamp(1rem, 0.94rem + 0.3vw, 1.0625rem);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
   }
 }
 
 @layer components {
   .container-site {
-    @apply mx-auto w-full max-w-[1200px] px-4 sm:px-8;
+    @apply mx-auto w-full max-w-[1200px];
+    padding-left: max(1rem, env(safe-area-inset-left));
+    padding-right: max(1rem, env(safe-area-inset-right));
+  }
+
+  @media (min-width: 640px) {
+    .container-site {
+      padding-left: max(2rem, env(safe-area-inset-left));
+      padding-right: max(2rem, env(safe-area-inset-right));
+    }
   }
 
   .btn-primary {
-    @apply inline-flex items-center justify-center gap-2 rounded-full bg-teal px-7 py-3.5 text-sm font-bold text-white transition hover:bg-teal-dark;
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-teal px-6 py-3 text-sm font-bold text-white transition hover:bg-teal-dark sm:px-7;
   }
 
   .btn-outline {
-    @apply inline-flex items-center justify-center gap-2 rounded-full border-2 border-teal px-7 py-3.5 text-sm font-bold text-teal transition hover:bg-teal hover:text-white;
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-full border-2 border-teal px-6 py-3 text-sm font-bold text-teal transition hover:bg-teal hover:text-white sm:px-7;
   }
 
   .btn-white {
-    @apply inline-flex items-center justify-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm font-bold text-teal transition hover:bg-cream;
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-bold text-teal transition hover:bg-cream sm:px-7;
   }
 
   .btn-ghost-white {
-    @apply inline-flex items-center justify-center gap-2 rounded-full border-2 border-white px-7 py-3.5 text-sm font-bold text-white transition hover:bg-white/10;
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-full border-2 border-white px-6 py-3 text-sm font-bold text-white transition hover:bg-white/10 sm:px-7;
+  }
+
+  .card-pad {
+    padding: clamp(1.25rem, 0.85rem + 1.6vw, 2rem);
+  }
+
+  .card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+    gap: clamp(1rem, 0.6rem + 1.2vw, 1.5rem);
+  }
+
+  .card-grid-tight {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 13.5rem), 1fr));
+    gap: clamp(0.875rem, 0.5rem + 1vw, 1.25rem);
+  }
+
+  .fluid-card {
+    container-type: inline-size;
+  }
+
+  .fluid-card h3 {
+    font-size: clamp(1.05rem, 0.7rem + 4cqi, 1.35rem);
   }
 
   .section-label {

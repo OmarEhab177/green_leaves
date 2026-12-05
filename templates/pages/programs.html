@@ -7,7 +7,7 @@
 {% include "partials/page_hero.html" with title="Our Programs" subtitle="Age-appropriate programs designed to nurture every stage of your child's development." bg_class="bg-lime" %}
 
 {% for program in programs %}
-<section class="{% cycle 'bg-white' 'bg-[#f7f8fa]' %} py-20">
+<section class="{% cycle 'bg-white' 'bg-[#f7f8fa]' %} py-section">
   <div class="container-site grid grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-14">
     {% if forloop.counter|divisibleby:2 %}
     <div class="max-lg:order-first">
@@ -17,7 +17,7 @@
       <div class="mb-4 inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-xs font-bold {{ program.bg }} {{ program.accent }}">
         <span>⏱</span> {{ program.ages }}
       </div>
-      <h2 class="mb-3 text-3xl font-black tracking-tight text-ink md:text-4xl">{{ program.name }}</h2>
+      <h2 class="mb-3 text-section font-black tracking-tight text-ink">{{ program.name }}</h2>
       <p class="mb-8 text-base leading-relaxed text-muted">{{ program.blurb }}</p>
       <ul class="mb-8 grid grid-cols-1 gap-x-6 gap-y-3 sm:grid-cols-2">
         {% for point in program.points %}
@@ -35,7 +35,7 @@
       <div class="mb-4 inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-xs font-bold {{ program.bg }} {{ program.accent }}">
         <span>⏱</span> {{ program.ages }}
       </div>
-      <h2 class="mb-3 text-3xl font-black tracking-tight text-ink md:text-4xl">{{ program.name }}</h2>
+      <h2 class="mb-3 text-section font-black tracking-tight text-ink">{{ program.name }}</h2>
       <p class="mb-8 text-base leading-relaxed text-muted">{{ program.blurb }}</p>
       <ul class="mb-8 grid grid-cols-1 gap-x-6 gap-y-3 sm:grid-cols-2">
         {% for point in program.points %}
@@ -57,16 +57,16 @@
 {% endfor %}
 
 {# Learning Areas #}
-<section class="bg-[#f7f8fa] py-20">
+<section class="bg-[#f7f8fa] py-section">
   <div class="container-site">
     <div class="mb-12 text-center">
       <p class="section-label mb-3 text-xs font-bold uppercase tracking-wider text-lime">HOLISTIC DEVELOPMENT</p>
-      <h2 class="mb-4 text-3xl font-black tracking-tight text-ink md:text-4xl">Learning Areas</h2>
+      <h2 class="mb-4 text-section font-black tracking-tight text-ink">Learning Areas</h2>
       <p class="mx-auto max-w-2xl text-base text-muted">Our curriculum covers all essential developmental domains.</p>
     </div>
-    <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+    <div class="card-grid-tight">
       {% for area in learning_areas %}
-      <article class="card-soft p-7 bg-white text-center">
+      <article class="card-soft card-pad bg-white text-center">
         <div class="mx-auto mb-5 inline-flex size-14 items-center justify-center rounded-2xl
           {% if area.icon == 'book' %}bg-[#eefaf9] text-teal
           {% elif area.icon == 'calculator' %}bg-[#ffede2] text-orange
@@ -103,11 +103,11 @@
 </section>
 
 {# Daily Schedule Timeline #}
-<section class="bg-white py-20">
+<section class="bg-white py-section">
   <div class="container-site max-w-4xl">
     <div class="mb-14 text-center">
       <p class="section-label mb-3 text-orange">SCHOOL DAY</p>
-      <h2 class="mb-4 text-3xl font-black tracking-tight text-ink md:text-4xl">
+      <h2 class="mb-4 text-section font-black tracking-tight text-ink">
         Typical <span class="text-orange">Daily Schedule</span>
       </h2>
       <p class="mx-auto max-w-xl text-base text-muted">A structured yet flexible day balancing learning, play, and rest.</p>
@@ -131,7 +131,7 @@
 {# Green CTA #}
 <section class="bg-lime py-16">
   <div class="container-site text-center">
-    <h2 class="mb-3 text-3xl font-black text-white">Ready to Enroll Your Child?</h2>
+    <h2 class="mb-3 text-section font-black text-white">Ready to Enroll Your Child?</h2>
     <p class="mb-8 text-base text-white/90">Give your child the best start in life with our comprehensive early childhood programs.</p>
     <a href="{% url 'pages:admissions' %}" class="inline-flex items-center gap-2 rounded-full bg-white px-8 py-3.5 text-sm font-extrabold text-ink shadow-soft hover:bg-cream">
       Apply Now

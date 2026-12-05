@@ -34,3 +34,7 @@ bin/tailwindcss
 .vscode/
 *.swp
 .DS_Store
+
+# Agent skills installed for local use. The shared copy lives in ~/.claude/skills.
+.agents/
+skills-lock.json

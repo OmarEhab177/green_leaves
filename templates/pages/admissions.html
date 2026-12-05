@@ -7,17 +7,17 @@
 {% include "partials/page_hero.html" with title="Admissions" subtitle="Begin your child's journey with us. A simple, transparent admission process." bg_class="bg-orange" %}
 
 {# 4-step process #}
-<section class="bg-white py-20">
+<section class="bg-white py-section">
   <div class="container-site">
     <div class="mb-14 text-center">
       <p class="section-label mb-3 text-orange">HOW TO APPLY</p>
-      <h2 class="text-3xl font-black tracking-tight text-ink md:text-4xl">
+      <h2 class="text-section font-black tracking-tight text-ink">
         Simple <span class="text-orange">4-Step Process</span>
       </h2>
     </div>
-    <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+    <div class="card-grid-tight">
       {% for step in admission_steps %}
-      <article class="card-soft relative p-8 text-center bg-white">
+      <article class="card-soft relative card-pad text-center bg-white">
         <span class="absolute top-4 right-4 flex size-7 items-center justify-center rounded-full bg-ink text-xs font-black text-white">
           {{ step.step }}
         </span>
@@ -45,11 +45,11 @@
 </section>
 
 {# Apply online + notes #}
-<section class="bg-[#f7f8fa] py-20">
+<section class="bg-[#f7f8fa] py-section">
   <div class="container-site grid grid-cols-1 items-start gap-10 lg:grid-cols-2 lg:gap-12">
     <div>
       <p class="section-label mb-3 text-xs font-bold uppercase tracking-wider text-teal">ONLINE APPLICATION</p>
-      <h2 class="mb-4 text-3xl font-black tracking-tight text-ink md:text-4xl">
+      <h2 class="mb-4 text-section font-black tracking-tight text-ink">
         Apply Online in <span class="text-teal">Minutes</span>
       </h2>
       <p class="mb-6 text-base leading-relaxed text-muted">
@@ -81,7 +81,7 @@
       </div>
     </div>
 
-    <aside class="card-soft p-8 bg-white">
+    <aside class="card-soft card-pad bg-white">
       <div class="mb-6 flex items-center gap-3">
         <span class="inline-flex size-8 items-center justify-center rounded-full bg-orange/10 text-orange font-bold">i</span>
         <h3 class="text-lg font-extrabold text-ink">Important Notes</h3>
@@ -117,11 +117,11 @@
 </section>
 
 {# Required documents #}
-<section class="bg-white py-20">
+<section class="bg-white py-section">
   <div class="container-site">
     <div class="mb-10 text-center">
       <p class="section-label mb-3 text-xs font-bold uppercase tracking-wider text-teal">DOCUMENTATION</p>
-      <h2 class="mb-3 text-3xl font-black tracking-tight text-ink md:text-4xl">
+      <h2 class="mb-3 text-section font-black tracking-tight text-ink">
         Required <span class="text-teal">Documents</span>
       </h2>
       <p class="mx-auto max-w-xl text-base text-muted">Please prepare the following documents to complete your application.</p>
@@ -140,17 +140,52 @@
 </section>
 
 {# Fee structure #}
-<section class="bg-[#f7f8fa] py-20">
+<section class="bg-[#f7f8fa] py-section">
   <div class="container-site">
     <div class="mb-10 text-center">
       <p class="section-label mb-3 text-lime">INVESTMENT IN YOUR CHILD</p>
-      <h2 class="mb-3 text-3xl font-black tracking-tight text-ink md:text-4xl">
+      <h2 class="mb-3 text-section font-black tracking-tight text-ink">
         2026–2027 <span class="text-lime">Fee Structure</span>
       </h2>
       <p class="mx-auto max-w-xl text-base text-muted">Transparent pricing with flexible payment options. All fees in Saudi Riyals (SR).</p>
     </div>
 
-    <div class="card-soft mx-auto max-w-4xl overflow-x-auto bg-white">
+    <div class="mx-auto grid max-w-4xl gap-4 md:hidden">
+      {% for row in fee_rows %}
+      <article class="card-soft card-pad">
+        <div class="mb-4 flex items-start justify-between gap-3">
+          <div>
+            <h3 class="text-lg font-extrabold text-ink">{{ row.program }}</h3>
+            <p class="text-sm font-semibold text-muted">{{ row.ages }}</p>
+          </div>
+          <p class="text-right">
+            <span class="block text-xs font-bold uppercase tracking-wide text-muted">Total</span>
+            <span class="text-xl font-black text-teal">{{ row.total }}</span>
+          </p>
+        </div>
+        <dl class="grid grid-cols-2 gap-3 text-sm">
+          <div class="rounded-xl bg-[#f7f8fa] px-3 py-2">
+            <dt class="text-xs font-bold text-muted">Reservation</dt>
+            <dd class="font-extrabold text-ink">{{ row.reservation }}</dd>
+          </div>
+          <div class="rounded-xl bg-[#f7f8fa] px-3 py-2">
+            <dt class="text-xs font-bold text-muted">1st</dt>
+            <dd class="font-extrabold text-ink">{{ row.first }}</dd>
+          </div>
+          <div class="rounded-xl bg-[#f7f8fa] px-3 py-2">
+            <dt class="text-xs font-bold text-muted">2nd</dt>
+            <dd class="font-extrabold text-ink">{{ row.second }}</dd>
+          </div>
+          <div class="rounded-xl bg-[#f7f8fa] px-3 py-2">
+            <dt class="text-xs font-bold text-muted">3rd</dt>
+            <dd class="font-extrabold text-ink">{{ row.third }}</dd>
+          </div>
+        </dl>
+      </article>
+      {% endfor %}
+    </div>
+
+    <div class="card-soft mx-auto hidden max-w-4xl overflow-x-auto bg-white md:block">
       <table class="w-full min-w-[640px] text-left text-xs">
         <thead class="bg-teal text-white">
           <tr>
@@ -192,11 +227,11 @@
 </section>
 
 {# Policies #}
-<section class="bg-white py-20">
+<section class="bg-white py-section">
   <div class="container-site max-w-3xl">
     <div class="mb-10 text-center">
       <p class="section-label mb-3 text-orange">POLICIES &amp; GUIDELINES</p>
-      <h2 class="text-3xl font-black tracking-tight text-ink md:text-4xl">
+      <h2 class="text-section font-black tracking-tight text-ink">
         Important <span class="text-orange">Policies</span>
       </h2>
     </div>
@@ -217,7 +252,7 @@
 {# Orange CTA #}
 <section class="bg-orange py-16">
   <div class="container-site text-center">
-    <h2 class="mb-3 text-3xl font-black text-white">Secure Your Child's Place Today</h2>
+    <h2 class="mb-3 text-section font-black text-white">Secure Your Child's Place Today</h2>
     <p class="mb-8 text-base text-white/90">Limited seats available for 2026–2027. Apply now to avoid disappointment.</p>
     <div class="flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-4">
       <a href="#application-form" class="inline-flex items-center gap-2 rounded-full bg-white px-8 py-3.5 text-sm font-extrabold text-ink shadow-soft hover:bg-cream">

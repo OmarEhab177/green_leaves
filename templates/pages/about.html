@@ -7,11 +7,11 @@
 {% include "partials/page_hero.html" with title="About Green Leaves" subtitle="Discover our story, values, and commitment to providing exceptional early childhood education." bg_class="bg-teal" %}
 
 {# Our story #}
-<section class="bg-white py-20">
+<section class="bg-white py-section">
   <div class="container-site grid grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-14">
     <div>
       <p class="section-label mb-3 text-teal">Our Story</p>
-      <h2 class="mb-6 text-3xl font-black tracking-tight text-ink md:text-4xl">
+      <h2 class="mb-6 text-section font-black tracking-tight text-ink">
         A Legacy of <span class="text-teal">Excellence Since 2008</span>
       </h2>
       <div class="space-y-4 text-base leading-relaxed text-muted">
@@ -39,9 +39,9 @@
 </section>
 
 {# Vision & mission #}
-<section class="bg-[#f7f8fa] py-20">
+<section class="bg-[#f7f8fa] py-section">
   <div class="container-site grid grid-cols-1 gap-6 md:grid-cols-2">
-    <article class="card-soft p-8 bg-white">
+    <article class="card-soft card-pad bg-white">
       <div class="mb-5 inline-flex size-14 items-center justify-center rounded-2xl bg-[#eefaf9] text-teal">
         <svg class="size-7 fill-none stroke-current stroke-2" viewBox="0 0 24 24">
           <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/>
@@ -53,7 +53,7 @@
         To be a leading international early childhood education institution in Saudi Arabia, recognized for nurturing well-rounded individuals who excel academically and embody strong moral values.
       </p>
     </article>
-    <article class="card-soft p-8 bg-white">
+    <article class="card-soft card-pad bg-white">
       <div class="mb-5 inline-flex size-14 items-center justify-center rounded-2xl bg-[#ffede2] text-orange">
         <svg class="size-7 fill-none stroke-current stroke-2" viewBox="0 0 24 24">
           <circle cx="12" cy="12" r="10"/>
@@ -70,17 +70,17 @@
 </section>
 
 {# Core values #}
-<section class="bg-white py-20">
+<section class="bg-white py-section">
   <div class="container-site">
     <div class="mb-12 text-center">
       <p class="section-label mb-3 text-xs font-bold uppercase tracking-wider text-orange">WHAT WE STAND FOR</p>
-      <h2 class="text-3xl font-black tracking-tight text-ink md:text-4xl">
+      <h2 class="text-section font-black tracking-tight text-ink">
         Our Core <span class="text-orange">Values</span>
       </h2>
     </div>
-    <div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+    <div class="card-grid">
       {% for value in core_values %}
-      <article class="card-soft p-8">
+      <article class="card-soft card-pad">
         <div class="mb-5 inline-flex size-14 items-center justify-center rounded-2xl
           {% if value.icon == 'heart' %}bg-[#fff1f2] text-[#f43f5e]
           {% elif value.icon == 'book' %}bg-[#eefaf9] text-teal
@@ -111,7 +111,7 @@
 </section>
 
 {# Director message #}
-<section class="bg-[#fffbeb] py-20">
+<section class="bg-[#fffbeb] py-section">
   <div class="container-site grid grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-14">
     <div class="relative mx-auto w-full max-w-md">
       <img src="{% static 'figma/images/image-008.png' %}" alt="Khulood Al-Fadli, Founder and Director" class="h-96 w-full rounded-[32px] object-cover object-top shadow-soft md:h-[520px]" width="420" height="520">
@@ -122,7 +122,7 @@
     </div>
     <div>
       <p class="section-label mb-2 text-orange">Message from the Director</p>
-      <h2 class="mb-4 text-3xl font-black tracking-tight text-ink md:text-4xl">
+      <h2 class="mb-4 text-section font-black tracking-tight text-ink">
         Welcome to Our <span class="text-orange">School Family</span>
       </h2>
       <div class="mb-6 text-4xl font-serif text-orange">“</div>
@@ -152,7 +152,7 @@
 {# Join CTA #}
 <section class="bg-[#0e746e]">
   <div class="container-site py-16 text-center">
-    <h2 class="mb-3 text-3xl font-black text-white">Join the Green Leaves Family</h2>
+    <h2 class="mb-3 text-section font-black text-white">Join the Green Leaves Family</h2>
     <p class="mb-8 text-base text-white/85">Give your child the gift of quality education in a nurturing environment. Limited seats available for 2026–2027.</p>
     <div class="flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-4">
       <a href="{% url 'pages:admissions' %}" class="inline-flex items-center justify-center rounded-full bg-orange px-7 py-3.5 text-sm font-bold text-white hover:brightness-110">Apply Now</a>

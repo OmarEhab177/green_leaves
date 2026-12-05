@@ -1,8 +1,8 @@
 <section class="relative overflow-hidden {{ bg_class|default:'bg-teal' }}">
   <div class="pointer-events-none absolute -left-24 -top-24 size-[360px] rounded-full bg-white/10"></div>
   <div class="pointer-events-none absolute -bottom-28 -right-20 size-[420px] rounded-full bg-white/10"></div>
-  <div class="container-site relative py-14 text-center text-white md:py-20">
-    <h1 class="mb-4 text-4xl font-black tracking-tight md:text-5xl">{{ title }}</h1>
+  <div class="container-site relative py-section text-center text-white">
+    <h1 class="mb-4 text-display font-black tracking-tight">{{ title }}</h1>
     {% if subtitle %}
     <p class="mx-auto max-w-2xl text-base leading-relaxed text-white/90">{{ subtitle }}</p>
     {% endif %}
