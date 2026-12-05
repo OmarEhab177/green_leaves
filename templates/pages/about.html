@@ -8,10 +8,10 @@
 
 {# Our story #}
 <section class="bg-white py-20">
-  <div class="container-site grid grid-cols-2 items-center gap-14">
+  <div class="container-site grid grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-14">
     <div>
       <p class="section-label mb-3 text-teal">Our Story</p>
-      <h2 class="mb-6 text-4xl font-black tracking-tight text-ink">
+      <h2 class="mb-6 text-3xl font-black tracking-tight text-ink md:text-4xl">
         A Legacy of <span class="text-teal">Excellence Since 2008</span>
       </h2>
       <div class="space-y-4 text-base leading-relaxed text-muted">
@@ -30,17 +30,17 @@
       </div>
     </div>
     <div class="grid grid-cols-2 gap-4">
-      <img src="{% static 'figma/images/image-010.jpg' %}" alt="Children finger painting" class="h-[220px] w-full rounded-2xl object-cover" width="280" height="220">
-      <img src="{% static 'figma/images/image-004.jpg' %}" alt="Outdoor playground activities" class="mt-6 h-[220px] w-full rounded-2xl object-cover" width="280" height="220">
-      <img src="{% static 'figma/images/image-012.png' %}" alt="Student focused on classroom work" class="h-[220px] w-full rounded-2xl object-cover" width="280" height="220">
-      <img src="{% static 'figma/images/image-016.png' %}" alt="Child practicing writing" class="-mt-6 h-[220px] w-full rounded-2xl object-cover" width="280" height="220">
+      <img src="{% static 'figma/images/image-010.jpg' %}" alt="Children finger painting" class="h-40 w-full rounded-2xl object-cover sm:h-[220px]" width="280" height="220">
+      <img src="{% static 'figma/images/image-004.jpg' %}" alt="Outdoor playground activities" class="h-40 w-full rounded-2xl object-cover sm:mt-6 sm:h-[220px]" width="280" height="220">
+      <img src="{% static 'figma/images/image-012.png' %}" alt="Student focused on classroom work" class="h-40 w-full rounded-2xl object-cover sm:h-[220px]" width="280" height="220">
+      <img src="{% static 'figma/images/image-016.png' %}" alt="Child practicing writing" class="h-40 w-full rounded-2xl object-cover sm:-mt-6 sm:h-[220px]" width="280" height="220">
     </div>
   </div>
 </section>
 
 {# Vision & mission #}
 <section class="bg-[#f7f8fa] py-20">
-  <div class="container-site grid grid-cols-2 gap-6">
+  <div class="container-site grid grid-cols-1 gap-6 md:grid-cols-2">
     <article class="card-soft p-8 bg-white">
       <div class="mb-5 inline-flex size-14 items-center justify-center rounded-2xl bg-[#eefaf9] text-teal">
         <svg class="size-7 fill-none stroke-current stroke-2" viewBox="0 0 24 24">
@@ -74,11 +74,11 @@
   <div class="container-site">
     <div class="mb-12 text-center">
       <p class="section-label mb-3 text-xs font-bold uppercase tracking-wider text-orange">WHAT WE STAND FOR</p>
-      <h2 class="text-4xl font-black tracking-tight text-ink">
+      <h2 class="text-3xl font-black tracking-tight text-ink md:text-4xl">
         Our Core <span class="text-orange">Values</span>
       </h2>
     </div>
-    <div class="grid grid-cols-3 gap-6">
+    <div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
       {% for value in core_values %}
       <article class="card-soft p-8">
         <div class="mb-5 inline-flex size-14 items-center justify-center rounded-2xl
@@ -112,9 +112,9 @@
 
 {# Director message #}
 <section class="bg-[#fffbeb] py-20">
-  <div class="container-site grid grid-cols-2 items-center gap-14">
+  <div class="container-site grid grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-14">
     <div class="relative mx-auto w-full max-w-md">
-      <img src="{% static 'figma/images/image-008.png' %}" alt="Khulood Al-Fadli, Founder and Director" class="h-[520px] w-full rounded-[32px] object-cover object-top shadow-soft" width="420" height="520">
+      <img src="{% static 'figma/images/image-008.png' %}" alt="Khulood Al-Fadli, Founder and Director" class="h-96 w-full rounded-[32px] object-cover object-top shadow-soft md:h-[520px]" width="420" height="520">
       <div class="absolute bottom-6 left-1/2 w-[85%] -translate-x-1/2 rounded-2xl bg-white px-5 py-4 text-center shadow-soft">
         <p class="font-extrabold text-ink">Khulood Al-Fadli</p>
         <p class="text-sm font-bold text-teal">Founder &amp; Director</p>
@@ -122,7 +122,7 @@
     </div>
     <div>
       <p class="section-label mb-2 text-orange">Message from the Director</p>
-      <h2 class="mb-4 text-4xl font-black tracking-tight text-ink">
+      <h2 class="mb-4 text-3xl font-black tracking-tight text-ink md:text-4xl">
         Welcome to Our <span class="text-orange">School Family</span>
       </h2>
       <div class="mb-6 text-4xl font-serif text-orange">“</div>
@@ -154,7 +154,7 @@
   <div class="container-site py-16 text-center">
     <h2 class="mb-3 text-3xl font-black text-white">Join the Green Leaves Family</h2>
     <p class="mb-8 text-base text-white/85">Give your child the gift of quality education in a nurturing environment. Limited seats available for 2026–2027.</p>
-    <div class="flex items-center justify-center gap-4">
+    <div class="flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-4">
       <a href="{% url 'pages:admissions' %}" class="inline-flex items-center justify-center rounded-full bg-orange px-7 py-3.5 text-sm font-bold text-white hover:brightness-110">Apply Now</a>
       <a href="{% url 'pages:contact' %}" class="btn-ghost-white">Schedule a Tour</a>
     </div>

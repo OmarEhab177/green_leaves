@@ -5,6 +5,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% block title %}Green Leaves International School{% endblock %}</title>
+  <link rel="icon" href="{% static 'favicon.ico' %}" sizes="any">
+  <link rel="icon" type="image/png" href="{% static 'figma/images/image-002.png' %}">
+  <link rel="apple-touch-icon" href="{% static 'figma/images/image-002.png' %}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
@@ -55,7 +58,7 @@
   {% endif %}
   {% block extra_head %}{% endblock %}
 </head>
-<body class="min-w-[1280px] font-body text-ink antialiased">
+<body class="overflow-x-hidden font-body text-ink antialiased">
   {% include "partials/header.html" %}
   <main>
     {% block content %}{% endblock %}

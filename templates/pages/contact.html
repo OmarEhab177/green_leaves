@@ -8,7 +8,7 @@
 
 {# Contact cards #}
 <section class="relative z-10 -mt-10 bg-transparent pb-6">
-  <div class="container-site grid grid-cols-4 gap-5">
+  <div class="container-site grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
     <article class="card-soft p-6 bg-white">
       <div class="mb-4 inline-flex size-12 items-center justify-center rounded-2xl bg-[#eefaf9] text-teal">
         <svg class="size-6 fill-none stroke-current stroke-2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
@@ -36,7 +36,7 @@
         <svg class="size-6 fill-none stroke-current stroke-2" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
       </div>
       <h3 class="mb-2 text-lg font-extrabold text-ink">Email Us</h3>
-      <p class="mb-4 text-sm text-muted">Green.Leaves661@gmail.com</p>
+      <p class="mb-4 break-all text-sm text-muted">Green.Leaves661@gmail.com</p>
       <a href="mailto:Green.Leaves661@gmail.com" class="inline-flex items-center gap-2 text-sm font-extrabold text-lime hover:underline">
         Send Email
         <span class="text-xs">→</span>
@@ -58,11 +58,11 @@
 
 {# Map + quick actions #}
 <section class="bg-white py-16">
-  <div class="container-site grid grid-cols-3 gap-6">
-    <div class="relative col-span-2 overflow-hidden rounded-[28px] bg-[#dceefc] shadow-soft">
+  <div class="container-site grid grid-cols-1 gap-6 lg:grid-cols-3">
+    <div class="relative overflow-hidden rounded-[28px] bg-[#dceefc] shadow-soft lg:col-span-2">
       <iframe
         title="Green Leaves location map"
-        class="h-[420px] w-full border-0"
+        class="h-64 w-full border-0 sm:h-[420px]"
         loading="lazy"
         referrerpolicy="no-referrer-when-downgrade"
         src="https://maps.google.com/maps?q=Jeddah%20Saudi%20Arabia&t=&z=13&ie=UTF8&iwloc=&output=embed">
@@ -131,10 +131,10 @@
 
 {# Inquiry / next steps #}
 <section class="bg-[#f7f8fa] py-20">
-  <div class="container-site grid grid-cols-2 items-start gap-12">
+  <div class="container-site grid grid-cols-1 items-start gap-10 lg:grid-cols-2 lg:gap-12">
     <div>
       <p class="section-label mb-3 text-xs font-bold uppercase tracking-wider text-teal">GET IN TOUCH</p>
-      <h2 class="mb-4 text-4xl font-black tracking-tight text-ink">
+      <h2 class="mb-4 text-3xl font-black tracking-tight text-ink md:text-4xl">
         Have Questions? <span class="text-teal">We’re Here to Help</span>
       </h2>
       <p class="mb-8 text-base leading-relaxed text-muted">
@@ -157,7 +157,7 @@
           </span>
           <div>
             <p class="text-xs font-bold text-muted uppercase">Email</p>
-            <a href="mailto:Green.Leaves661@gmail.com" class="font-extrabold text-ink hover:text-teal">Green.Leaves661@gmail.com</a>
+            <a href="mailto:Green.Leaves661@gmail.com" class="break-all font-extrabold text-ink hover:text-teal">Green.Leaves661@gmail.com</a>
           </div>
         </li>
         <li class="flex items-center gap-4">
@@ -198,7 +198,7 @@
 
 {# Gallery strip #}
 <section class="bg-white py-16">
-  <div class="container-site grid grid-cols-4 gap-4">
+  <div class="container-site grid grid-cols-2 gap-4 lg:grid-cols-4">
     <img src="{% static 'figma/images/image-010.jpg' %}" alt="Creative classroom activity" class="h-48 w-full rounded-2xl object-cover" width="280" height="192">
     <img src="{% static 'figma/images/image-003.jpg' %}" alt="Reading corner" class="h-48 w-full rounded-2xl object-cover" width="280" height="192">
     <img src="{% static 'figma/images/image-001.jpg' %}" alt="Focused learning" class="h-48 w-full rounded-2xl object-cover" width="280" height="192">

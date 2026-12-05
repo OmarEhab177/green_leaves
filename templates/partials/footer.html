@@ -1,6 +1,6 @@
 {% load static %}
 <footer class="bg-navy text-white">
-  <div class="container-site grid grid-cols-4 gap-10 py-16">
+  <div class="container-site grid grid-cols-1 gap-10 py-12 sm:grid-cols-2 lg:grid-cols-4 lg:py-16">
     <div>
       <div class="mb-5 flex items-center gap-3">
         <img src="{% static 'figma/images/image-002.png' %}" alt="Green Leaves International School" class="size-14 object-contain" width="56" height="56">
@@ -73,7 +73,7 @@
             <rect width="20" height="16" x="2" y="4" rx="2"/>
             <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
           </svg>
-          <a href="mailto:Green.Leaves661@gmail.com" class="hover:text-white">Green.Leaves661@gmail.com</a>
+          <a href="mailto:Green.Leaves661@gmail.com" class="break-all hover:text-white">Green.Leaves661@gmail.com</a>
         </li>
       </ul>
       <div class="mt-6">
@@ -85,7 +85,7 @@
   </div>
 
   <div class="border-t border-white/10">
-    <div class="container-site flex items-center justify-between py-5 text-xs text-white/50">
+    <div class="container-site flex flex-col items-center justify-between gap-2 py-5 text-center text-xs text-white/50 sm:flex-row sm:text-left">
       <p>© {% now "Y" %} Green Leaves International School. All rights reserved.</p>
       <p>Licensed by Ministry of Education | CR: 4030487131</p>
     </div>

@@ -11,11 +11,11 @@
   <div class="container-site">
     <div class="mb-14 text-center">
       <p class="section-label mb-3 text-orange">HOW TO APPLY</p>
-      <h2 class="text-4xl font-black tracking-tight text-ink">
+      <h2 class="text-3xl font-black tracking-tight text-ink md:text-4xl">
         Simple <span class="text-orange">4-Step Process</span>
       </h2>
     </div>
-    <div class="grid grid-cols-4 gap-6">
+    <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
       {% for step in admission_steps %}
       <article class="card-soft relative p-8 text-center bg-white">
         <span class="absolute top-4 right-4 flex size-7 items-center justify-center rounded-full bg-ink text-xs font-black text-white">
@@ -46,10 +46,10 @@
 
 {# Apply online + notes #}
 <section class="bg-[#f7f8fa] py-20">
-  <div class="container-site grid grid-cols-2 items-start gap-12">
+  <div class="container-site grid grid-cols-1 items-start gap-10 lg:grid-cols-2 lg:gap-12">
     <div>
       <p class="section-label mb-3 text-xs font-bold uppercase tracking-wider text-teal">ONLINE APPLICATION</p>
-      <h2 class="mb-4 text-4xl font-black tracking-tight text-ink">
+      <h2 class="mb-4 text-3xl font-black tracking-tight text-ink md:text-4xl">
         Apply Online in <span class="text-teal">Minutes</span>
       </h2>
       <p class="mb-6 text-base leading-relaxed text-muted">
@@ -73,7 +73,7 @@
           Direct communication with admissions team
         </li>
       </ul>
-      <div class="flex items-center gap-4">
+      <div class="flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-4">
         <a href="#application-form" class="btn-primary">
           <span class="text-xs">↗</span> Start Online Application
         </a>
@@ -121,12 +121,12 @@
   <div class="container-site">
     <div class="mb-10 text-center">
       <p class="section-label mb-3 text-xs font-bold uppercase tracking-wider text-teal">DOCUMENTATION</p>
-      <h2 class="mb-3 text-4xl font-black tracking-tight text-ink">
+      <h2 class="mb-3 text-3xl font-black tracking-tight text-ink md:text-4xl">
         Required <span class="text-teal">Documents</span>
       </h2>
       <p class="mx-auto max-w-xl text-base text-muted">Please prepare the following documents to complete your application.</p>
     </div>
-    <div class="grid grid-cols-3 gap-6 max-w-4xl mx-auto">
+    <div class="mx-auto grid max-w-4xl grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
       {% for doc in required_documents %}
       <article class="card-soft p-6 flex items-center gap-4 bg-white">
         <div class="inline-flex size-12 shrink-0 items-center justify-center rounded-2xl bg-[#eefaf9] text-teal">
@@ -144,14 +144,14 @@
   <div class="container-site">
     <div class="mb-10 text-center">
       <p class="section-label mb-3 text-lime">INVESTMENT IN YOUR CHILD</p>
-      <h2 class="mb-3 text-4xl font-black tracking-tight text-ink">
+      <h2 class="mb-3 text-3xl font-black tracking-tight text-ink md:text-4xl">
         2026–2027 <span class="text-lime">Fee Structure</span>
       </h2>
       <p class="mx-auto max-w-xl text-base text-muted">Transparent pricing with flexible payment options. All fees in Saudi Riyals (SR).</p>
     </div>
 
-    <div class="card-soft overflow-hidden bg-white max-w-4xl mx-auto">
-      <table class="w-full text-left text-xs">
+    <div class="card-soft mx-auto max-w-4xl overflow-x-auto bg-white">
+      <table class="w-full min-w-[640px] text-left text-xs">
         <thead class="bg-teal text-white">
           <tr>
             <th class="px-6 py-4 font-extrabold">Program</th>
@@ -180,7 +180,7 @@
       </table>
     </div>
 
-    <div class="mt-8 grid grid-cols-3 gap-6 max-w-4xl mx-auto">
+    <div class="mx-auto mt-8 grid max-w-4xl grid-cols-1 gap-6 sm:grid-cols-3">
       {% for item in fee_extras %}
       <article class="card-soft p-6 text-center bg-white">
         <p class="mb-1 text-xs font-bold text-muted">{{ item.title }}</p>
@@ -196,7 +196,7 @@
   <div class="container-site max-w-3xl">
     <div class="mb-10 text-center">
       <p class="section-label mb-3 text-orange">POLICIES &amp; GUIDELINES</p>
-      <h2 class="text-4xl font-black tracking-tight text-ink">
+      <h2 class="text-3xl font-black tracking-tight text-ink md:text-4xl">
         Important <span class="text-orange">Policies</span>
       </h2>
     </div>
@@ -219,7 +219,7 @@
   <div class="container-site text-center">
     <h2 class="mb-3 text-3xl font-black text-white">Secure Your Child's Place Today</h2>
     <p class="mb-8 text-base text-white/90">Limited seats available for 2026–2027. Apply now to avoid disappointment.</p>
-    <div class="flex items-center justify-center gap-4">
+    <div class="flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-4">
       <a href="#application-form" class="inline-flex items-center gap-2 rounded-full bg-white px-8 py-3.5 text-sm font-extrabold text-ink shadow-soft hover:bg-cream">
         <span class="text-xs">↗</span> Apply Online Now
       </a>
