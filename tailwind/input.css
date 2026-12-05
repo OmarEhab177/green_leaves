@@ -1,5 +1,5 @@
 @import "tailwindcss";
-@source "../../templates/**/*.html";
+@source "../templates/**/*.html";
 
 @theme {
   --font-display: "Nunito", ui-sans-serif, system-ui, sans-serif;
