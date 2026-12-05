@@ -10,17 +10,34 @@
 <section class="bg-white py-20">
   <div class="container-site">
     <div class="mb-14 text-center">
-      <p class="section-label mb-3 text-teal">How It Works</p>
-      <h2 class="text-4xl font-black tracking-tight text-ink">Simple 4-Step Process</h2>
+      <p class="section-label mb-3 text-orange">HOW TO APPLY</p>
+      <h2 class="text-4xl font-black tracking-tight text-ink">
+        Simple <span class="text-orange">4-Step Process</span>
+      </h2>
     </div>
     <div class="grid grid-cols-4 gap-6">
       {% for step in admission_steps %}
-      <article class="relative text-center">
-        <div class="mx-auto mb-5 flex size-16 items-center justify-center rounded-full {{ step.color }} text-xl font-black text-white shadow-soft">
+      <article class="card-soft relative p-8 text-center bg-white">
+        <span class="absolute top-4 right-4 flex size-7 items-center justify-center rounded-full bg-ink text-xs font-black text-white">
           {{ step.step }}
+        </span>
+        <div class="mx-auto mb-5 flex size-14 items-center justify-center rounded-2xl
+          {% if step.step == 1 %}bg-[#eefaf9] text-teal
+          {% elif step.step == 2 %}bg-[#ffede2] text-orange
+          {% elif step.step == 3 %}bg-[#ecfdf5] text-lime
+          {% else %}bg-[#fef3c7] text-[#f59e0b]{% endif %}">
+          {% if step.step == 1 %}
+            <svg class="size-7 fill-none stroke-current stroke-2" viewBox="0 0 24 24"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M15 2H9a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1V3a1 1 0 0 0-1-1Z"/><path d="M9 12h6"/><path d="M9 16h6"/></svg>
+          {% elif step.step == 2 %}
+            <svg class="size-7 fill-none stroke-current stroke-2" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/><path d="M8 14h.01"/><path d="M12 14h.01"/><path d="M16 14h.01"/><path d="M8 18h.01"/><path d="M12 18h.01"/></svg>
+          {% elif step.step == 3 %}
+            <svg class="size-7 fill-none stroke-current stroke-2" viewBox="0 0 24 24"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>
+          {% else %}
+            <svg class="size-7 fill-none stroke-current stroke-2" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="5" rx="2"/><line x1="2" x2="22" y1="10" y2="10"/></svg>
+          {% endif %}
         </div>
         <h3 class="mb-2 text-lg font-extrabold text-ink">{{ step.title }}</h3>
-        <p class="text-sm leading-relaxed text-muted">{{ step.text }}</p>
+        <p class="text-xs leading-relaxed text-muted">{{ step.text }}</p>
       </article>
       {% endfor %}
     </div>
@@ -31,64 +48,68 @@
 <section class="bg-[#f7f8fa] py-20">
   <div class="container-site grid grid-cols-2 items-start gap-12">
     <div>
-      <h2 class="mb-4 text-4xl font-black tracking-tight text-ink">Apply Online in Minutes</h2>
+      <p class="section-label mb-3 text-xs font-bold uppercase tracking-wider text-teal">ONLINE APPLICATION</p>
+      <h2 class="mb-4 text-4xl font-black tracking-tight text-ink">
+        Apply Online in <span class="text-teal">Minutes</span>
+      </h2>
       <p class="mb-6 text-base leading-relaxed text-muted">
-        Start your application whenever you’re ready. Our admissions team will guide you through assessment,
-        documents, and enrollment.
+        Complete our secure online application form. It only takes a few minutes.
       </p>
       <ul class="mb-8 space-y-3">
-        <li class="flex items-center gap-3 text-sm font-bold text-ink">
-          <img src="{% static 'figma/icons/icon-040.svg' %}" alt="" class="size-4" width="16" height="16">
+        <li class="flex items-center gap-3 text-xs font-bold text-ink">
+          <span class="inline-flex size-5 items-center justify-center rounded-full bg-teal/10 text-teal">✓</span>
           Secure and confidential application process
         </li>
-        <li class="flex items-center gap-3 text-sm font-bold text-ink">
-          <img src="{% static 'figma/icons/icon-040.svg' %}" alt="" class="size-4" width="16" height="16">
-          Friendly assessment and campus tour
+        <li class="flex items-center gap-3 text-xs font-bold text-ink">
+          <span class="inline-flex size-5 items-center justify-center rounded-full bg-teal/10 text-teal">✓</span>
+          Receive confirmation within 24–48 hours
         </li>
-        <li class="flex items-center gap-3 text-sm font-bold text-ink">
-          <img src="{% static 'figma/icons/icon-040.svg' %}" alt="" class="size-4" width="16" height="16">
-          Clear next steps from our admissions team
+        <li class="flex items-center gap-3 text-xs font-bold text-ink">
+          <span class="inline-flex size-5 items-center justify-center rounded-full bg-teal/10 text-teal">✓</span>
+          Track your application status online
+        </li>
+        <li class="flex items-center gap-3 text-xs font-bold text-ink">
+          <span class="inline-flex size-5 items-center justify-center rounded-full bg-teal/10 text-teal">✓</span>
+          Direct communication with admissions team
         </li>
       </ul>
       <div class="flex items-center gap-4">
-        <a href="#application-form" class="btn-primary">Start Online Application</a>
+        <a href="#application-form" class="btn-primary">
+          <span class="text-xs">↗</span> Start Online Application
+        </a>
         <a href="{% url 'pages:contact' %}" class="btn-outline">Schedule a Tour</a>
       </div>
     </div>
 
-    <aside class="card-soft p-7">
-      <div class="mb-6 rounded-2xl bg-[#fff4ea] px-5 py-4">
-        <p class="text-sm font-extrabold text-orange">2026-2027 Registration is now open!</p>
-        <p class="mt-1 text-sm text-muted">Limited seats available — apply early to secure your preferred program.</p>
+    <aside class="card-soft p-8 bg-white">
+      <div class="mb-6 flex items-center gap-3">
+        <span class="inline-flex size-8 items-center justify-center rounded-full bg-orange/10 text-orange font-bold">i</span>
+        <h3 class="text-lg font-extrabold text-ink">Important Notes</h3>
       </div>
-      <ul class="space-y-4 text-sm">
-        <li class="flex items-start gap-3">
-          <img src="{% static 'figma/icons/icon-020.svg' %}" alt="" class="mt-0.5 size-4" width="16" height="16">
-          <div>
-            <p class="font-extrabold text-ink">Office Hours</p>
-            <p class="text-muted">Sunday – Thursday / 8:00 AM – 2:30 PM</p>
-          </div>
+      <div class="mb-6 rounded-2xl bg-[#fff4ea] p-4 text-xs">
+        <p class="font-bold text-orange">2026–2027 Registration is now open!</p>
+        <p class="text-muted mt-1">Limited seats. Early application highly recommended.</p>
+      </div>
+      <ul class="space-y-3 text-xs text-muted">
+        <li class="flex items-start gap-2.5">
+          <span class="text-teal font-bold">✓</span>
+          <span>Administration Office: Sun – Thu, 8:00 AM – 3:00 PM</span>
         </li>
-        <li class="flex items-start gap-3">
-          <img src="{% static 'figma/icons/icon-005.svg' %}" alt="" class="mt-0.5 size-4" width="16" height="16">
-          <div>
-            <p class="font-extrabold text-ink">Registration Fee</p>
-            <p class="text-muted">SR 1,200</p>
-          </div>
+        <li class="flex items-start gap-2.5">
+          <span class="text-teal font-bold">✓</span>
+          <span>Registration fee for new students: SR 1,200 (non-refundable)</span>
         </li>
-        <li class="flex items-start gap-3">
-          <img src="{% static 'figma/icons/icon-005.svg' %}" alt="" class="mt-0.5 size-4" width="16" height="16">
-          <div>
-            <p class="font-extrabold text-ink">Reservation Fee</p>
-            <p class="text-muted">SR 4,500</p>
-          </div>
+        <li class="flex items-start gap-2.5">
+          <span class="text-teal font-bold">✓</span>
+          <span>Reservation fee: SR 4,500 (applied toward tuition)</span>
         </li>
-        <li class="flex items-start gap-3">
-          <img src="{% static 'figma/icons/icon-020.svg' %}" alt="" class="mt-0.5 size-4" width="16" height="16">
-          <div>
-            <p class="font-extrabold text-ink">Dismissal / Daycare</p>
-            <p class="text-muted">Dismissal 1:30 PM · Daycare available on request</p>
-          </div>
+        <li class="flex items-start gap-2.5">
+          <span class="text-teal font-bold">✓</span>
+          <span>Dismissal time: 1:30 PM for all programs</span>
+        </li>
+        <li class="flex items-start gap-2.5">
+          <span class="text-teal font-bold">✓</span>
+          <span>Daycare available from 2:00 PM – 4:00 PM at SR 230/month</span>
         </li>
       </ul>
     </aside>
@@ -99,16 +120,19 @@
 <section class="bg-white py-20">
   <div class="container-site">
     <div class="mb-10 text-center">
-      <p class="section-label mb-3 text-teal">Checklist</p>
-      <h2 class="text-4xl font-black tracking-tight text-ink">Required Documents</h2>
+      <p class="section-label mb-3 text-xs font-bold uppercase tracking-wider text-teal">DOCUMENTATION</p>
+      <h2 class="mb-3 text-4xl font-black tracking-tight text-ink">
+        Required <span class="text-teal">Documents</span>
+      </h2>
+      <p class="mx-auto max-w-xl text-base text-muted">Please prepare the following documents to complete your application.</p>
     </div>
-    <div class="grid grid-cols-5 gap-4">
+    <div class="grid grid-cols-3 gap-6 max-w-4xl mx-auto">
       {% for doc in required_documents %}
-      <article class="card-soft px-4 py-6 text-center">
-        <div class="mx-auto mb-4 inline-flex size-12 items-center justify-center rounded-2xl bg-mint">
-          <img src="{% static 'figma/icons/icon-036.svg' %}" alt="" class="size-6" width="24" height="24">
+      <article class="card-soft p-6 flex items-center gap-4 bg-white">
+        <div class="inline-flex size-12 shrink-0 items-center justify-center rounded-2xl bg-[#eefaf9] text-teal">
+          <svg class="size-6 fill-none stroke-current stroke-2" viewBox="0 0 24 24"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>
         </div>
-        <p class="text-sm font-bold leading-snug text-ink">{{ doc }}</p>
+        <p class="text-xs font-bold leading-snug text-ink">{{ doc }}</p>
       </article>
       {% endfor %}
     </div>
@@ -119,42 +143,48 @@
 <section class="bg-[#f7f8fa] py-20">
   <div class="container-site">
     <div class="mb-10 text-center">
-      <p class="section-label mb-3 text-orange">Tuition</p>
-      <h2 class="text-4xl font-black tracking-tight text-ink">2026–2027 Fee Structure</h2>
+      <p class="section-label mb-3 text-lime">INVESTMENT IN YOUR CHILD</p>
+      <h2 class="mb-3 text-4xl font-black tracking-tight text-ink">
+        2026–2027 <span class="text-lime">Fee Structure</span>
+      </h2>
+      <p class="mx-auto max-w-xl text-base text-muted">Transparent pricing with flexible payment options. All fees in Saudi Riyals (SR).</p>
     </div>
 
-    <div class="card-soft overflow-hidden">
-      <table class="w-full text-left text-sm">
+    <div class="card-soft overflow-hidden bg-white max-w-4xl mx-auto">
+      <table class="w-full text-left text-xs">
         <thead class="bg-teal text-white">
           <tr>
-            <th class="px-5 py-4 font-extrabold">Program</th>
-            <th class="px-5 py-4 font-extrabold">Reservation</th>
-            <th class="px-5 py-4 font-extrabold">1st</th>
-            <th class="px-5 py-4 font-extrabold">2nd</th>
-            <th class="px-5 py-4 font-extrabold">3rd</th>
-            <th class="px-5 py-4 font-extrabold">Total</th>
+            <th class="px-6 py-4 font-extrabold">Program</th>
+            <th class="px-6 py-4 font-extrabold">Reservation</th>
+            <th class="px-6 py-4 font-extrabold">1st</th>
+            <th class="px-6 py-4 font-extrabold">2nd</th>
+            <th class="px-6 py-4 font-extrabold">3rd</th>
+            <th class="px-6 py-4 font-extrabold">Total</th>
           </tr>
         </thead>
-        <tbody class="bg-white text-ink">
+        <tbody class="divide-y divide-black/5 text-ink">
           {% for row in fee_rows %}
-          <tr class="border-t border-black/5">
-            <td class="px-5 py-4 font-extrabold">{{ row.program }}</td>
-            <td class="px-5 py-4">SR {{ row.reservation }}</td>
-            <td class="px-5 py-4">SR {{ row.first }}</td>
-            <td class="px-5 py-4">SR {{ row.second }}</td>
-            <td class="px-5 py-4">SR {{ row.third }}</td>
-            <td class="px-5 py-4 font-extrabold text-teal">SR {{ row.total }}</td>
+          <tr>
+            <td class="px-6 py-4">
+              <p class="font-extrabold text-sm">{{ row.program }}</p>
+              <p class="text-[11px] text-muted">{{ row.ages }}</p>
+            </td>
+            <td class="px-6 py-4 font-bold">{{ row.reservation }}</td>
+            <td class="px-6 py-4 font-bold">{{ row.first }}</td>
+            <td class="px-6 py-4 font-bold">{{ row.second }}</td>
+            <td class="px-6 py-4 font-bold">{{ row.third }}</td>
+            <td class="px-6 py-4 font-black text-teal text-sm">{{ row.total }}</td>
           </tr>
           {% endfor %}
         </tbody>
       </table>
     </div>
 
-    <div class="mt-6 grid grid-cols-3 gap-4">
+    <div class="mt-8 grid grid-cols-3 gap-6 max-w-4xl mx-auto">
       {% for item in fee_extras %}
-      <article class="card-soft px-6 py-5 text-center">
-        <p class="mb-1 text-sm font-bold text-muted">{{ item.title }}</p>
-        <p class="text-xl font-black text-teal">{{ item.amount }}</p>
+      <article class="card-soft p-6 text-center bg-white">
+        <p class="mb-1 text-xs font-bold text-muted">{{ item.title }}</p>
+        <p class="text-lg font-black text-teal">{{ item.amount }}</p>
       </article>
       {% endfor %}
     </div>
@@ -165,85 +195,41 @@
 <section class="bg-white py-20">
   <div class="container-site max-w-3xl">
     <div class="mb-10 text-center">
-      <p class="section-label mb-3 text-teal">Good to Know</p>
-      <h2 class="text-4xl font-black tracking-tight text-ink">Important Policies</h2>
+      <p class="section-label mb-3 text-orange">POLICIES &amp; GUIDELINES</p>
+      <h2 class="text-4xl font-black tracking-tight text-ink">
+        Important <span class="text-orange">Policies</span>
+      </h2>
     </div>
     <div class="space-y-3">
       {% for policy in policies %}
-      <details class="card-soft group px-6 py-4">
-        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-base font-extrabold text-ink">
+      <details class="card-soft group px-6 py-4 bg-white">
+        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-sm font-extrabold text-ink">
           {{ policy.title }}
-          <img src="{% static 'figma/icons/icon-019.svg' %}" alt="" class="size-3 opacity-60 transition group-open:rotate-180" width="12" height="6">
+          <span class="text-xs text-muted transition group-open:rotate-180">∨</span>
         </summary>
-        <p class="mt-3 text-sm leading-relaxed text-muted">{{ policy.text }}</p>
+        <p class="mt-3 text-xs leading-relaxed text-muted">{{ policy.text }}</p>
       </details>
       {% endfor %}
     </div>
   </div>
 </section>
 
-{# Application form UI only #}
-<section id="application-form" class="bg-cream-soft py-20">
-  <div class="container-site max-w-3xl">
-    <div class="mb-10 text-center">
-      <p class="section-label mb-3 text-orange">Application</p>
-      <h2 class="mb-3 text-4xl font-black tracking-tight text-ink">Online Application Form</h2>
-      <p class="text-base text-muted">UI only for now — email and backend wiring comes later.</p>
-    </div>
-    <form class="card-soft grid grid-cols-2 gap-5 p-8" action="#" method="post" onsubmit="return false;">
-      {% csrf_token %}
-      <label class="block text-sm font-bold text-ink">
-        Parent / Guardian Name
-        <input type="text" name="parent_name" class="mt-2 w-full rounded-xl border border-black/10 px-4 py-3 font-normal text-ink outline-none focus:border-teal" placeholder="Full name">
-      </label>
-      <label class="block text-sm font-bold text-ink">
-        Phone
-        <input type="tel" name="phone" class="mt-2 w-full rounded-xl border border-black/10 px-4 py-3 font-normal text-ink outline-none focus:border-teal" placeholder="+966 ...">
-      </label>
-      <label class="block text-sm font-bold text-ink">
-        Email
-        <input type="email" name="email" class="mt-2 w-full rounded-xl border border-black/10 px-4 py-3 font-normal text-ink outline-none focus:border-teal" placeholder="name@example.com">
-      </label>
-      <label class="block text-sm font-bold text-ink">
-        Child’s Name
-        <input type="text" name="child_name" class="mt-2 w-full rounded-xl border border-black/10 px-4 py-3 font-normal text-ink outline-none focus:border-teal" placeholder="Full name">
-      </label>
-      <label class="block text-sm font-bold text-ink">
-        Program
-        <select name="program" class="mt-2 w-full rounded-xl border border-black/10 px-4 py-3 font-normal text-ink outline-none focus:border-teal">
-          <option>Nursery</option>
-          <option>KG 1</option>
-          <option>KG 2</option>
-          <option>KG 3</option>
-        </select>
-      </label>
-      <label class="block text-sm font-bold text-ink">
-        Preferred Start
-        <input type="text" name="start" class="mt-2 w-full rounded-xl border border-black/10 px-4 py-3 font-normal text-ink outline-none focus:border-teal" placeholder="2026-2027">
-      </label>
-      <label class="col-span-2 block text-sm font-bold text-ink">
-        Notes
-        <textarea name="notes" rows="4" class="mt-2 w-full rounded-xl border border-black/10 px-4 py-3 font-normal text-ink outline-none focus:border-teal" placeholder="Tell us anything helpful..."></textarea>
-      </label>
-      <div class="col-span-2">
-        <button type="submit" class="btn-primary" disabled title="Backend wiring comes later">
-          Submit Application (Coming Soon)
-        </button>
-      </div>
-    </form>
-  </div>
-</section>
-
 {# Orange CTA #}
-<section class="bg-orange">
-  <div class="container-site flex items-center justify-between gap-10 py-14">
-    <h2 class="text-3xl font-black text-white">Secure Your Child’s Place Today</h2>
-    <div class="flex items-center gap-4">
-      <a href="#application-form" class="btn-white">Apply Online Now</a>
-      <a href="#" class="btn-ghost-white">Download Application (PDF)</a>
+<section class="bg-orange py-16">
+  <div class="container-site text-center">
+    <h2 class="mb-3 text-3xl font-black text-white">Secure Your Child's Place Today</h2>
+    <p class="mb-8 text-base text-white/90">Limited seats available for 2026–2027. Apply now to avoid disappointment.</p>
+    <div class="flex items-center justify-center gap-4">
+      <a href="#application-form" class="inline-flex items-center gap-2 rounded-full bg-white px-8 py-3.5 text-sm font-extrabold text-ink shadow-soft hover:bg-cream">
+        <span class="text-xs">↗</span> Apply Online Now
+      </a>
+      <a href="#" class="btn-ghost-white">
+        <span class="text-xs">⤓</span> Download Application (PDF)
+      </a>
     </div>
   </div>
 </section>
 
 {% include "partials/cta_banner.html" %}
 {% endblock %}
+

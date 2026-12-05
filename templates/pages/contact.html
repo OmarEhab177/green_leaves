@@ -9,48 +9,48 @@
 {# Contact cards #}
 <section class="relative z-10 -mt-10 bg-transparent pb-6">
   <div class="container-site grid grid-cols-4 gap-5">
-    <article class="card-soft p-6">
-      <div class="mb-4 inline-flex size-12 items-center justify-center rounded-full bg-mint">
-        <img src="{% static 'figma/icons/icon-027.svg' %}" alt="" class="size-5" width="20" height="20">
+    <article class="card-soft p-6 bg-white">
+      <div class="mb-4 inline-flex size-12 items-center justify-center rounded-2xl bg-[#eefaf9] text-teal">
+        <svg class="size-6 fill-none stroke-current stroke-2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
       </div>
       <h3 class="mb-2 text-lg font-extrabold text-ink">Visit Us</h3>
       <p class="mb-4 text-sm text-muted">Jeddah, Saudi Arabia</p>
       <a href="https://maps.google.com/?q=Jeddah+Saudi+Arabia" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-sm font-extrabold text-teal hover:underline">
         Get Directions
-        <img src="{% static 'figma/icons/icon-016.svg' %}" alt="" class="size-3" width="12" height="12">
+        <span class="text-xs">→</span>
       </a>
     </article>
-    <article class="card-soft p-6">
-      <div class="mb-4 inline-flex size-12 items-center justify-center rounded-full bg-[#fff4ea]">
-        <img src="{% static 'figma/icons/icon-008.svg' %}" alt="" class="size-5" width="20" height="20">
+    <article class="card-soft p-6 bg-white">
+      <div class="mb-4 inline-flex size-12 items-center justify-center rounded-2xl bg-[#ffede2] text-orange">
+        <svg class="size-6 fill-current" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
       </div>
       <h3 class="mb-2 text-lg font-extrabold text-ink">Call Us</h3>
       <p class="mb-4 text-sm text-muted">+966 50 534 0002</p>
       <a href="tel:+966505340002" class="inline-flex items-center gap-2 text-sm font-extrabold text-orange hover:underline">
         Call Now
-        <img src="{% static 'figma/icons/icon-016.svg' %}" alt="" class="size-3" width="12" height="12">
+        <span class="text-xs">→</span>
       </a>
     </article>
-    <article class="card-soft p-6">
-      <div class="mb-4 inline-flex size-12 items-center justify-center rounded-full bg-[#f4faea]">
-        <img src="{% static 'figma/icons/icon-011.svg' %}" alt="" class="size-5" width="20" height="20">
+    <article class="card-soft p-6 bg-white">
+      <div class="mb-4 inline-flex size-12 items-center justify-center rounded-2xl bg-[#ecfdf5] text-lime">
+        <svg class="size-6 fill-none stroke-current stroke-2" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
       </div>
       <h3 class="mb-2 text-lg font-extrabold text-ink">Email Us</h3>
       <p class="mb-4 text-sm text-muted">Green.Leaves661@gmail.com</p>
       <a href="mailto:Green.Leaves661@gmail.com" class="inline-flex items-center gap-2 text-sm font-extrabold text-lime hover:underline">
         Send Email
-        <img src="{% static 'figma/icons/icon-016.svg' %}" alt="" class="size-3" width="12" height="12">
+        <span class="text-xs">→</span>
       </a>
     </article>
-    <article class="card-soft p-6">
-      <div class="mb-4 inline-flex size-12 items-center justify-center rounded-full bg-[#fffbeb]">
-        <img src="{% static 'figma/icons/icon-020.svg' %}" alt="" class="size-5" width="20" height="20">
+    <article class="card-soft p-6 bg-white">
+      <div class="mb-4 inline-flex size-12 items-center justify-center rounded-2xl bg-[#fef3c7] text-[#f59e0b]">
+        <svg class="size-6 fill-none stroke-current stroke-2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
       </div>
       <h3 class="mb-2 text-lg font-extrabold text-ink">Office Hours</h3>
       <p class="mb-4 text-sm text-muted">Sun – Thu / 8:00 AM – 3:00 PM</p>
-      <a href="{% url 'pages:admissions' %}" class="inline-flex items-center gap-2 text-sm font-extrabold text-[#c99a00] hover:underline">
+      <a href="{% url 'pages:admissions' %}" class="inline-flex items-center gap-2 text-sm font-extrabold text-[#f59e0b] hover:underline">
         Schedule Visit
-        <img src="{% static 'figma/icons/icon-016.svg' %}" alt="" class="size-3" width="12" height="12">
+        <span class="text-xs">→</span>
       </a>
     </article>
   </div>
@@ -68,39 +68,61 @@
         src="https://maps.google.com/maps?q=Jeddah%20Saudi%20Arabia&t=&z=13&ie=UTF8&iwloc=&output=embed">
       </iframe>
       <a href="https://maps.google.com/?q=Jeddah+Saudi+Arabia" target="_blank" rel="noopener" class="absolute left-4 top-4 rounded-full bg-white px-4 py-2 text-sm font-extrabold text-teal shadow-soft hover:bg-cream">
-        Open in Maps
+        Open in Maps ↗
       </a>
     </div>
 
     <div class="space-y-5">
-      <article class="card-soft p-6">
+      <article class="card-soft p-6 bg-white">
         <h3 class="mb-4 text-lg font-extrabold text-ink">Quick Actions</h3>
         <ul class="space-y-3">
           <li>
-            <a href="{% url 'pages:admissions' %}#application-form" class="flex items-center justify-between rounded-xl bg-[#f7f8fa] px-4 py-3 text-sm font-bold text-ink hover:bg-mint">
-              Apply Online
-              <img src="{% static 'figma/icons/icon-016.svg' %}" alt="" class="size-3" width="12" height="12">
+            <a href="{% url 'pages:admissions' %}#application-form" class="flex items-center gap-3.5 rounded-2xl bg-[#eefaf9] p-3 text-sm font-extrabold text-ink hover:bg-teal/10 transition">
+              <span class="inline-flex size-9 items-center justify-center rounded-xl bg-teal text-white">
+                <svg class="size-4 fill-none stroke-current stroke-2" viewBox="0 0 24 24"><line x1="22" x2="11" y1="2" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              </span>
+              <div>
+                <p class="text-sm font-bold text-ink">Apply Online</p>
+                <p class="text-[11px] font-normal text-muted">Start your application</p>
+              </div>
             </a>
           </li>
           <li>
-            <a href="{% url 'pages:admissions' %}" class="flex items-center justify-between rounded-xl bg-[#f7f8fa] px-4 py-3 text-sm font-bold text-ink hover:bg-mint">
-              Schedule a Tour
-              <img src="{% static 'figma/icons/icon-016.svg' %}" alt="" class="size-3" width="12" height="12">
+            <a href="{% url 'pages:admissions' %}" class="flex items-center gap-3.5 rounded-2xl bg-[#ffede2] p-3 text-sm font-extrabold text-ink hover:bg-orange/10 transition">
+              <span class="inline-flex size-9 items-center justify-center rounded-xl bg-orange text-white">
+                <svg class="size-4 fill-none stroke-current stroke-2" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg>
+              </span>
+              <div>
+                <p class="text-sm font-bold text-ink">Schedule a Tour</p>
+                <p class="text-[11px] font-normal text-muted">Book a school visit</p>
+              </div>
             </a>
           </li>
           <li>
-            <a href="{% url 'pages:admissions' %}" class="flex items-center justify-between rounded-xl bg-[#f7f8fa] px-4 py-3 text-sm font-bold text-ink hover:bg-mint">
-              Fee Information
-              <img src="{% static 'figma/icons/icon-016.svg' %}" alt="" class="size-3" width="12" height="12">
+            <a href="{% url 'pages:admissions' %}" class="flex items-center gap-3.5 rounded-2xl bg-[#ecfdf5] p-3 text-sm font-extrabold text-ink hover:bg-lime/10 transition">
+              <span class="inline-flex size-9 items-center justify-center rounded-xl bg-lime text-white">
+                <svg class="size-4 fill-none stroke-current stroke-2" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              </span>
+              <div>
+                <p class="text-sm font-bold text-ink">Fee Information</p>
+                <p class="text-[11px] font-normal text-muted">View tuition details</p>
+              </div>
             </a>
           </li>
         </ul>
       </article>
-      <article class="card-soft p-6">
+      <article class="card-soft p-6 bg-white">
         <h3 class="mb-4 text-lg font-extrabold text-ink">Follow Us</h3>
-        <div class="flex flex-col gap-3">
-          <a href="#" class="inline-flex items-center justify-center rounded-full bg-gradient-to-r from-[#f58529] via-[#dd2a7b] to-[#8134af] px-5 py-3 text-sm font-bold text-white">Instagram</a>
-          <a href="#" class="inline-flex items-center justify-center rounded-full bg-[#ff0000] px-5 py-3 text-sm font-bold text-white">YouTube</a>
+        <p class="mb-4 text-xs leading-relaxed text-muted">Stay connected and see what’s happening at Green Leaves.</p>
+        <div class="flex items-center gap-3">
+          <a href="#" class="inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-[#d92e7f] px-5 py-3 text-xs font-bold text-white hover:opacity-90 transition">
+            <svg class="size-4 fill-none stroke-current stroke-2" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+            Instagram
+          </a>
+          <a href="#" class="inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-[#ff0000] px-5 py-3 text-xs font-bold text-white hover:opacity-90 transition">
+            <svg class="size-4 fill-current" viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="#fff"/></svg>
+            YouTube
+          </a>
         </div>
       </article>
     </div>
@@ -111,7 +133,7 @@
 <section class="bg-[#f7f8fa] py-20">
   <div class="container-site grid grid-cols-2 items-start gap-12">
     <div>
-      <p class="section-label mb-3 text-teal">Get in Touch</p>
+      <p class="section-label mb-3 text-xs font-bold uppercase tracking-wider text-teal">GET IN TOUCH</p>
       <h2 class="mb-4 text-4xl font-black tracking-tight text-ink">
         Have Questions? <span class="text-teal">We’re Here to Help</span>
       </h2>
@@ -120,38 +142,55 @@
         find the right program for their child.
       </p>
       <ul class="space-y-4 text-sm">
-        <li class="flex items-center gap-3">
-          <span class="inline-flex size-10 items-center justify-center rounded-full bg-white shadow-soft">
-            <img src="{% static 'figma/icons/icon-008.svg' %}" alt="" class="size-4" width="16" height="16">
+        <li class="flex items-center gap-4">
+          <span class="inline-flex size-12 items-center justify-center rounded-2xl bg-[#eefaf9] text-teal">
+            <svg class="size-5 fill-current" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
           </span>
-          <a href="tel:+966505340002" class="font-bold text-ink hover:text-teal">+966 50 534 0002</a>
+          <div>
+            <p class="text-xs font-bold text-muted uppercase">Phone</p>
+            <a href="tel:+966505340002" class="font-extrabold text-ink hover:text-teal">+966 50 534 0002</a>
+          </div>
         </li>
-        <li class="flex items-center gap-3">
-          <span class="inline-flex size-10 items-center justify-center rounded-full bg-white shadow-soft">
-            <img src="{% static 'figma/icons/icon-011.svg' %}" alt="" class="size-4" width="16" height="16">
+        <li class="flex items-center gap-4">
+          <span class="inline-flex size-12 items-center justify-center rounded-2xl bg-[#ffede2] text-orange">
+            <svg class="size-5 fill-none stroke-current stroke-2" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
           </span>
-          <a href="mailto:Green.Leaves661@gmail.com" class="font-bold text-ink hover:text-teal">Green.Leaves661@gmail.com</a>
+          <div>
+            <p class="text-xs font-bold text-muted uppercase">Email</p>
+            <a href="mailto:Green.Leaves661@gmail.com" class="font-extrabold text-ink hover:text-teal">Green.Leaves661@gmail.com</a>
+          </div>
         </li>
-        <li class="flex items-center gap-3">
-          <span class="inline-flex size-10 items-center justify-center rounded-full bg-white shadow-soft">
-            <img src="{% static 'figma/icons/icon-027.svg' %}" alt="" class="size-4" width="16" height="16">
+        <li class="flex items-center gap-4">
+          <span class="inline-flex size-12 items-center justify-center rounded-2xl bg-[#ecfdf5] text-lime">
+            <svg class="size-5 fill-none stroke-current stroke-2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
           </span>
-          <span class="font-bold text-ink">Jeddah, Saudi Arabia</span>
+          <div>
+            <p class="text-xs font-bold text-muted uppercase">Address</p>
+            <span class="font-extrabold text-ink">Jeddah, Saudi Arabia</span>
+          </div>
         </li>
       </ul>
     </div>
 
-    <aside class="card-soft p-8">
-      <h3 class="mb-6 text-2xl font-extrabold text-ink">Ready to Take the Next Step?</h3>
+    <aside class="card-soft p-8 bg-white">
+      <h3 class="mb-2 text-2xl font-extrabold text-ink">Ready to Take the Next Step?</h3>
+      <p class="mb-6 text-xs text-muted">Start your child's application or schedule a personalized school tour.</p>
       <div class="space-y-3">
-        <a href="{% url 'pages:admissions' %}#application-form" class="btn-primary w-full">Apply Online Now</a>
-        <a href="{% url 'pages:admissions' %}" class="inline-flex w-full items-center justify-center gap-2 rounded-full border-2 border-orange px-7 py-3.5 text-sm font-bold text-orange transition hover:bg-orange hover:text-white">
+        <a href="{% url 'pages:admissions' %}#application-form" class="btn-primary w-full justify-center">
+          <svg class="size-4 fill-none stroke-current stroke-2" viewBox="0 0 24 24"><line x1="22" x2="11" y1="2" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          Apply Online Now
+        </a>
+        <a href="{% url 'pages:admissions' %}" class="inline-flex w-full items-center justify-center gap-2 rounded-full border-2 border-orange px-7 py-3.5 text-sm font-extrabold text-orange transition hover:bg-orange hover:text-white">
+          <svg class="size-4 fill-none stroke-current stroke-2" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg>
           Schedule a School Tour
         </a>
-        <a href="{% url 'pages:admissions' %}" class="btn-outline w-full">View Fee Structure</a>
+        <a href="{% url 'pages:admissions' %}" class="btn-outline w-full justify-center">
+          <svg class="size-4 fill-none stroke-current stroke-2" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          View Fee Structure
+        </a>
       </div>
       <p class="mt-6 text-center text-xs text-muted">
-        Licensed by Ministry of Education · CR: 4030487131
+        Licensed by Ministry of Education | CR: 4030487131
       </p>
     </aside>
   </div>

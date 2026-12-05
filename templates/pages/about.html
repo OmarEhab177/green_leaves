@@ -10,30 +10,30 @@
 <section class="bg-white py-20">
   <div class="container-site grid grid-cols-2 items-center gap-14">
     <div>
-      <p class="section-label mb-3 text-orange">Our Story</p>
+      <p class="section-label mb-3 text-teal">Our Story</p>
       <h2 class="mb-6 text-4xl font-black tracking-tight text-ink">
         A Legacy of <span class="text-teal">Excellence Since 2008</span>
       </h2>
       <div class="space-y-4 text-base leading-relaxed text-muted">
         <p>
-          Green Leaves International School was founded to give Jeddah families a safe, loving place where young
-          children can learn, grow, and thrive.
+          Founded in 2008 by Khulood Al-Fadli, Green Leaves International School began with a simple yet powerful vision: to create a safe, nurturing environment where children could learn through experience and play.
         </p>
         <p>
-          Licensed by the Ministry of Education, we combine international early-learning programs with Arabic,
-          Quran, and strong values education — preparing children for a confident next step.
+          Over the years, we have grown into one of Jeddah's most trusted international playgroups, serving hundreds of families and graduating thousands of young learners.
         </p>
         <p>
-          For more than 18 years, our teachers and leadership have focused on small classes, warm relationships,
-          and a curriculum that builds literacy, numeracy, character, and joy.
+          Our school is licensed by the Ministry of Education (License No. 52021482) and operates under Commercial Registration No. 4030487131.
+        </p>
+        <p>
+          We combine the best of international curricula with Arabic language and Islamic values, creating a balanced educational experience.
         </p>
       </div>
     </div>
     <div class="grid grid-cols-2 gap-4">
-      <img src="{% static 'figma/images/image-015.png' %}" alt="Children creating art" class="h-[220px] w-full rounded-2xl object-cover" width="280" height="220">
-      <img src="{% static 'figma/images/image-003.jpg' %}" alt="Child reading in classroom" class="mt-8 h-[220px] w-full rounded-2xl object-cover" width="280" height="220">
-      <img src="{% static 'figma/images/image-009.jpg' %}" alt="Hands-on learning" class="h-[220px] w-full rounded-2xl object-cover" width="280" height="220">
-      <img src="{% static 'figma/images/image-005.jpg' %}" alt="Outdoor school activity" class="-mt-8 h-[220px] w-full rounded-2xl object-cover" width="280" height="220">
+      <img src="{% static 'figma/images/image-010.jpg' %}" alt="Children finger painting" class="h-[220px] w-full rounded-2xl object-cover" width="280" height="220">
+      <img src="{% static 'figma/images/image-004.jpg' %}" alt="Outdoor playground activities" class="mt-6 h-[220px] w-full rounded-2xl object-cover" width="280" height="220">
+      <img src="{% static 'figma/images/image-012.png' %}" alt="Student focused on classroom work" class="h-[220px] w-full rounded-2xl object-cover" width="280" height="220">
+      <img src="{% static 'figma/images/image-016.png' %}" alt="Child practicing writing" class="-mt-6 h-[220px] w-full rounded-2xl object-cover" width="280" height="220">
     </div>
   </div>
 </section>
@@ -41,24 +41,29 @@
 {# Vision & mission #}
 <section class="bg-[#f7f8fa] py-20">
   <div class="container-site grid grid-cols-2 gap-6">
-    <article class="card-soft p-8">
-      <div class="mb-5 inline-flex size-14 items-center justify-center rounded-full bg-mint">
-        <img src="{% static 'figma/icons/icon-027.svg' %}" alt="" class="size-7" width="28" height="28">
+    <article class="card-soft p-8 bg-white">
+      <div class="mb-5 inline-flex size-14 items-center justify-center rounded-2xl bg-[#eefaf9] text-teal">
+        <svg class="size-7 fill-none stroke-current stroke-2" viewBox="0 0 24 24">
+          <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/>
+          <circle cx="12" cy="12" r="3"/>
+        </svg>
       </div>
       <h3 class="mb-3 text-2xl font-extrabold text-ink">Our Vision</h3>
       <p class="text-base leading-relaxed text-muted">
-        To be a trusted early childhood school where every child feels loved, inspired, and ready for lifelong learning —
-        rooted in strong values and international standards.
+        To be a leading international early childhood education institution in Saudi Arabia, recognized for nurturing well-rounded individuals who excel academically and embody strong moral values.
       </p>
     </article>
-    <article class="card-soft p-8">
-      <div class="mb-5 inline-flex size-14 items-center justify-center rounded-full bg-[#fff4ea]">
-        <img src="{% static 'figma/icons/icon-005.svg' %}" alt="" class="size-7" width="28" height="28">
+    <article class="card-soft p-8 bg-white">
+      <div class="mb-5 inline-flex size-14 items-center justify-center rounded-2xl bg-[#ffede2] text-orange">
+        <svg class="size-7 fill-none stroke-current stroke-2" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="10"/>
+          <circle cx="12" cy="12" r="6"/>
+          <circle cx="12" cy="12" r="2"/>
+        </svg>
       </div>
       <h3 class="mb-3 text-2xl font-extrabold text-ink">Our Mission</h3>
       <p class="text-base leading-relaxed text-muted">
-        To provide high-quality education, dedicated care, and a safe friendly atmosphere that develops children’s minds,
-        character, language, and confidence through experience and play.
+        To provide a safe, loving, and stimulating environment where children develop a lifelong love for learning through play-based experiences, international curricula, and values-based education.
       </p>
     </article>
   </div>
@@ -68,18 +73,36 @@
 <section class="bg-white py-20">
   <div class="container-site">
     <div class="mb-12 text-center">
-      <p class="section-label mb-3 text-orange">What We Stand For</p>
+      <p class="section-label mb-3 text-xs font-bold uppercase tracking-wider text-orange">WHAT WE STAND FOR</p>
       <h2 class="text-4xl font-black tracking-tight text-ink">
         Our Core <span class="text-orange">Values</span>
       </h2>
     </div>
-    <div class="grid grid-cols-3 gap-5">
+    <div class="grid grid-cols-3 gap-6">
       {% for value in core_values %}
-      <article class="card-soft p-7">
-        <div class="mb-4 inline-flex size-12 items-center justify-center rounded-2xl {{ value.color }}">
-          <img src="{% static 'figma/icons/icon-025.svg' %}" alt="" class="size-6" width="24" height="24">
+      <article class="card-soft p-8">
+        <div class="mb-5 inline-flex size-14 items-center justify-center rounded-2xl
+          {% if value.icon == 'heart' %}bg-[#fff1f2] text-[#f43f5e]
+          {% elif value.icon == 'book' %}bg-[#eefaf9] text-teal
+          {% elif value.icon == 'shield' %}bg-[#eff6ff] text-[#3b82f6]
+          {% elif value.icon == 'users' %}bg-[#f3e8ff] text-[#a855f7]
+          {% elif value.icon == 'award' %}bg-[#fef3c7] text-[#f59e0b]
+          {% else %}bg-[#ecfdf5] text-[#10b981]{% endif %}">
+          {% if value.icon == 'heart' %}
+            <svg class="size-6 fill-none stroke-current stroke-2" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+          {% elif value.icon == 'book' %}
+            <svg class="size-6 fill-none stroke-current stroke-2" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          {% elif value.icon == 'shield' %}
+            <svg class="size-6 fill-none stroke-current stroke-2" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          {% elif value.icon == 'users' %}
+            <svg class="size-6 fill-none stroke-current stroke-2" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          {% elif value.icon == 'award' %}
+            <svg class="size-6 fill-none stroke-current stroke-2" viewBox="0 0 24 24"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+          {% else %}
+            <svg class="size-6 fill-none stroke-current stroke-2" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          {% endif %}
         </div>
-        <h3 class="mb-2 text-xl font-extrabold text-ink">{{ value.title }}</h3>
+        <h3 class="mb-3 text-xl font-extrabold text-ink">{{ value.title }}</h3>
         <p class="text-sm leading-relaxed text-muted">{{ value.text }}</p>
       </article>
       {% endfor %}
@@ -88,7 +111,7 @@
 </section>
 
 {# Director message #}
-<section class="bg-cream-soft py-20">
+<section class="bg-[#fffbeb] py-20">
   <div class="container-site grid grid-cols-2 items-center gap-14">
     <div class="relative mx-auto w-full max-w-md">
       <img src="{% static 'figma/images/image-008.png' %}" alt="Khulood Al-Fadli, Founder and Director" class="h-[520px] w-full rounded-[32px] object-cover object-top shadow-soft" width="420" height="520">
@@ -98,38 +121,39 @@
       </div>
     </div>
     <div>
-      <p class="section-label mb-3 text-orange">Message from the Director</p>
-      <h2 class="mb-6 text-4xl font-black tracking-tight text-ink">
+      <p class="section-label mb-2 text-orange">Message from the Director</p>
+      <h2 class="mb-4 text-4xl font-black tracking-tight text-ink">
         Welcome to Our <span class="text-orange">School Family</span>
       </h2>
+      <div class="mb-6 text-4xl font-serif text-orange">“</div>
       <div class="space-y-4 text-base leading-relaxed text-muted">
         <p>
-          It is our honor to welcome you and your precious children to Green Leaves International School.
-          We aim to provide high quality education, special care, dedicated staff, and a safe friendly atmosphere.
+          It is our honor to welcome you and your precious children to Green Leaves International School. We aim to provide you with high quality education, special care, dedicated staff, and a safe friendly atmosphere.
         </p>
         <p>
-          We offer a balanced international education that includes Your Baby Can Read and the well-known curriculum
-          Scott Foresman &amp; Harcourt, alongside Arabic and Quran classes.
+          We offer a balanced international education that includes Your Baby Can Read and the well-known curriculum Scott Foresman &amp; Harcourt. Not to mention our Arabic and Quran classes.
         </p>
         <p>
-          We focus on values and morals that help children become good members of their family first, then their community —
-          with particular attention to etiquette and character.
+          We also focus on values and morals that kids need to become good members in their family first then their country, paying particular attention to etiquettes.
+        </p>
+        <p>
+          “Children are like wet cement. Whatever falls on them makes an impression.” So we make sure that whatever knowledge we put in their minds makes a good impression.
         </p>
       </div>
-      <p class="mt-8 text-base font-extrabold text-orange">
-        Yours sincerely,<br>
-        Khulood Al-Fadli<br>
-        <span class="text-sm font-bold text-teal">Owner &amp; Director</span>
-      </p>
+      <div class="mt-8">
+        <p class="text-sm font-bold text-ink">Yours sincerely,</p>
+        <p class="text-base font-extrabold text-orange">Khulood Al-Fadli</p>
+        <p class="text-xs font-bold text-muted">Owner &amp; Director</p>
+      </div>
     </div>
   </div>
 </section>
 
 {# Join CTA #}
-<section class="bg-teal-deep">
+<section class="bg-[#0e746e]">
   <div class="container-site py-16 text-center">
     <h2 class="mb-3 text-3xl font-black text-white">Join the Green Leaves Family</h2>
-    <p class="mb-8 text-base text-white/85">Limited seats available for the 2026-2027 academic year.</p>
+    <p class="mb-8 text-base text-white/85">Give your child the gift of quality education in a nurturing environment. Limited seats available for 2026–2027.</p>
     <div class="flex items-center justify-center gap-4">
       <a href="{% url 'pages:admissions' %}" class="inline-flex items-center justify-center rounded-full bg-orange px-7 py-3.5 text-sm font-bold text-white hover:brightness-110">Apply Now</a>
       <a href="{% url 'pages:contact' %}" class="btn-ghost-white">Schedule a Tour</a>
@@ -139,3 +163,4 @@
 
 {% include "partials/cta_banner.html" %}
 {% endblock %}
+

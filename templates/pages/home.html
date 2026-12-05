@@ -5,74 +5,89 @@
 
 {% block content %}
 {# Hero #}
-<section class="relative overflow-hidden bg-cream">
-  <div class="pointer-events-none absolute -left-24 top-10 size-[420px] rounded-full bg-[#fff1c9] blur-3xl"></div>
-  <div class="pointer-events-none absolute -right-16 top-32 size-[380px] rounded-full bg-[#d7f3f1] blur-3xl"></div>
+<section class="relative overflow-hidden bg-cream pb-12 pt-16">
+  <div class="pointer-events-none absolute left-0 top-10 size-[500px] rounded-full bg-orange/15 blur-3xl"></div>
+  <div class="pointer-events-none absolute -right-16 top-32 size-[420px] rounded-full bg-teal/15 blur-3xl"></div>
 
-  <div class="container-site relative grid grid-cols-2 items-center gap-14 py-20">
-    <div>
-      <div class="mb-6 inline-flex items-center gap-2 rounded-full bg-teal/10 px-4 py-2 text-sm font-bold text-teal">
-        <img src="{% static 'figma/icons/icon-020.svg' %}" alt="" class="size-4" width="16" height="16">
-        2026-2027 Registration Now Open
+  <div class="container-site relative">
+    <div class="grid grid-cols-2 items-center gap-14 py-8">
+      <div>
+        <div class="mb-6 inline-flex items-center gap-2 rounded-full bg-teal/10 px-4 py-2 text-xs font-bold text-teal">
+          <svg class="size-3.5 fill-amber-400" viewBox="0 0 24 24">
+            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+          </svg>
+          2026–2027 Registration Now Open
+        </div>
+
+        <h1 class="mb-5 max-w-xl text-[54px] font-black leading-[1.1] tracking-tight text-ink">
+          A Safe, Loving Place to
+          <span class="text-teal">Learn</span>,
+          <span class="text-orange">Grow</span>, and
+          <span class="text-lime">Thrive</span>.
+        </h1>
+
+        <p class="mb-8 max-w-lg text-base leading-relaxed text-muted">
+          Green Leaves International School provides a nurturing environment where your child develops through play-based learning, international curriculum, and dedicated care since 2008.
+        </p>
+
+        <div class="mb-10 flex items-center gap-4">
+          <a href="{% url 'pages:admissions' %}" class="btn-primary">
+            Apply Now
+            <span class="text-xs">→</span>
+          </a>
+          <a href="{% url 'pages:about' %}" class="btn-outline">Explore Our School</a>
+        </div>
+
+        <div class="flex items-center gap-8 text-xs font-bold text-ink/80">
+          <span class="inline-flex items-center gap-2">
+            <span class="inline-flex size-5 items-center justify-center rounded-full bg-teal/10 text-teal">
+              ✓
+            </span>
+            Ministry Licensed
+          </span>
+          <span class="inline-flex items-center gap-2">
+            <span class="inline-flex size-5 items-center justify-center rounded-full bg-teal/10 text-teal">
+              ✓
+            </span>
+            Since 2008
+          </span>
+          <span class="inline-flex items-center gap-2">
+            <span class="inline-flex size-5 items-center justify-center rounded-full bg-teal/10 text-teal">
+              ✓
+            </span>
+            Ages 1.10 – 5.9
+          </span>
+        </div>
       </div>
 
-      <h1 class="mb-5 max-w-xl text-[52px] font-black leading-[1.1] tracking-tight text-ink">
-        A Safe, Loving Place to
-        <span class="text-teal">Learn</span>,
-        <span class="text-orange">Grow</span>, and
-        <span class="text-lime">Thrive</span>.
-      </h1>
+      <div class="relative">
+        <div class="grid grid-cols-2 gap-4">
+          <img src="{% static 'figma/images/image-015.png' %}" alt="Children enjoying creative play" class="h-[240px] w-full rounded-[24px] object-cover shadow-soft" width="360" height="450">
+          <img src="{% static 'figma/images/image-016.png' %}" alt="Student focused on classroom work" class="h-[240px] w-full rounded-[24px] object-cover shadow-soft" width="360" height="450">
+          <img src="{% static 'figma/images/image-012.png' %}" alt="Happy learner writing in class" class="h-[240px] w-full rounded-[24px] object-cover shadow-soft" width="360" height="450">
+          <img src="{% static 'figma/images/image-013.png' %}" alt="Child practicing early literacy" class="h-[240px] w-full rounded-[24px] object-cover shadow-soft" width="360" height="450">
+        </div>
 
-      <p class="mb-8 max-w-lg text-base leading-relaxed text-muted">
-        Green Leaves International School in Jeddah nurtures children ages 1.10–5.9 with a loving environment,
-        international curriculum, and values that last a lifetime.
-      </p>
-
-      <div class="mb-10 flex items-center gap-4">
-        <a href="{% url 'pages:admissions' %}" class="btn-primary">
-          Apply Now
-          <img src="{% static 'figma/icons/icon-016.svg' %}" alt="" class="size-3 brightness-0 invert" width="12" height="12">
-        </a>
-        <a href="{% url 'pages:about' %}" class="btn-outline">Explore Our School</a>
-      </div>
-
-      <div class="flex items-center gap-8 text-sm font-bold text-ink/80">
-        <span class="inline-flex items-center gap-2">
-          <span class="inline-flex size-6 items-center justify-center rounded-full bg-teal/10">
-            <img src="{% static 'figma/icons/icon-040.svg' %}" alt="" class="size-3.5" width="14" height="14">
+        {# 18+ Years Badge with Graduation Cap #}
+        <div class="absolute bottom-6 left-1/2 z-10 flex -translate-x-1/2 items-center gap-3.5 rounded-2xl bg-white px-6 py-3.5 shadow-soft border border-black/5">
+          <span class="inline-flex size-11 items-center justify-center rounded-2xl bg-[#eefaf9] text-teal">
+            <svg class="size-6 fill-none stroke-current stroke-2 stroke-linecap-round stroke-linejoin-round" viewBox="0 0 24 24">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+              <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+            </svg>
           </span>
-          Ministry Licensed
-        </span>
-        <span class="inline-flex items-center gap-2">
-          <span class="inline-flex size-6 items-center justify-center rounded-full bg-teal/10">
-            <img src="{% static 'figma/icons/icon-040.svg' %}" alt="" class="size-3.5" width="14" height="14">
-          </span>
-          Since 2008
-        </span>
-        <span class="inline-flex items-center gap-2">
-          <span class="inline-flex size-6 items-center justify-center rounded-full bg-teal/10">
-            <img src="{% static 'figma/icons/icon-040.svg' %}" alt="" class="size-3.5" width="14" height="14">
-          </span>
-          Ages 1.10 – 5.9
-        </span>
+          <div>
+            <p class="text-base font-black leading-none text-ink">18+</p>
+            <p class="mt-1 text-xs font-semibold leading-none text-muted">Years of Excellence</p>
+          </div>
+        </div>
       </div>
     </div>
 
-    <div class="relative">
-      <div class="grid grid-cols-2 gap-4">
-        <img src="{% static 'figma/images/image-015.png' %}" alt="Children enjoying creative play" class="h-[250px] w-full rounded-[28px] object-cover shadow-soft" width="360" height="450">
-        <img src="{% static 'figma/images/image-012.png' %}" alt="Student focused on classroom work" class="mt-10 h-[250px] w-full rounded-[28px] object-cover shadow-soft" width="360" height="450">
-        <img src="{% static 'figma/images/image-013.png' %}" alt="Happy learner writing in class" class="h-[250px] w-full rounded-[28px] object-cover shadow-soft" width="360" height="450">
-        <img src="{% static 'figma/images/image-016.png' %}" alt="Child practicing early literacy" class="-mt-10 h-[250px] w-full rounded-[28px] object-cover shadow-soft" width="360" height="450">
-      </div>
-      <div class="absolute bottom-8 left-1/2 z-10 flex -translate-x-1/2 items-center gap-3 rounded-2xl bg-white px-5 py-3 shadow-soft">
-        <span class="inline-flex size-10 items-center justify-center rounded-full bg-teal/10">
-          <img src="{% static 'figma/icons/icon-005.svg' %}" alt="" class="size-5" width="20" height="20">
-        </span>
-        <div>
-          <p class="text-sm font-extrabold text-ink">18+ Years of Excellence</p>
-          <p class="text-xs text-muted">Trusted by Jeddah families</p>
-        </div>
+    {# Mouse Scroll Capsule Indicator #}
+    <div class="mt-8 flex justify-center">
+      <div class="flex h-9 w-5 items-start justify-center rounded-full border-2 border-teal/40 pt-1.5">
+        <div class="size-1.5 rounded-full bg-teal animate-bounce"></div>
       </div>
     </div>
   </div>
@@ -81,41 +96,47 @@
 {# Welcome #}
 <section class="bg-white py-20">
   <div class="container-site text-center">
-    <p class="section-label mb-3 text-teal">Welcome to Green Leaves</p>
+    <p class="section-label mb-3 text-xs font-bold uppercase tracking-wider text-teal">WELCOME TO GREEN LEAVES</p>
     <h2 class="mb-5 text-4xl font-black tracking-tight text-ink">
       Nurturing Young Minds in <span class="text-orange">Jeddah</span>
     </h2>
     <p class="mx-auto mb-14 max-w-3xl text-base leading-relaxed text-muted">
-      We create a warm, stimulating environment where every child feels safe, valued, and excited to learn —
-      building strong foundations in academics, language, character, and confidence.
+      It is our honor to welcome you and your precious children to Green Leaves International School. We strive to provide high-quality education, exceptional care, dedicated staff, and a safe, friendly learning environment where every child flourishes.
     </p>
 
     <div class="grid grid-cols-3 gap-6 text-left">
       <article class="card-soft p-8">
-        <div class="mb-5 inline-flex size-14 items-center justify-center rounded-2xl bg-[#ffe8ec]">
-          <img src="{% static 'figma/icons/icon-025.svg' %}" alt="" class="size-7" width="28" height="28">
+        <div class="mb-5 inline-flex size-14 items-center justify-center rounded-2xl bg-[#fff1f2] text-[#f43f5e]">
+          <svg class="size-7 fill-none stroke-current stroke-2" viewBox="0 0 24 24">
+            <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
+          </svg>
         </div>
         <h3 class="mb-3 text-xl font-extrabold text-ink">Loving Environment</h3>
         <p class="text-sm leading-relaxed text-muted">
-          Small, caring classes where children feel secure, encouraged, and free to explore.
+          A warm, nurturing atmosphere where every child feels safe, loved, and valued as part of our school family.
         </p>
       </article>
       <article class="card-soft p-8">
-        <div class="mb-5 inline-flex size-14 items-center justify-center rounded-2xl bg-mint">
-          <img src="{% static 'figma/icons/icon-029.svg' %}" alt="" class="size-7" width="28" height="28">
+        <div class="mb-5 inline-flex size-14 items-center justify-center rounded-2xl bg-[#eefaf9] text-teal">
+          <svg class="size-7 fill-none stroke-current stroke-2" viewBox="0 0 24 24">
+            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+          </svg>
         </div>
         <h3 class="mb-3 text-xl font-extrabold text-ink">International Curriculum</h3>
         <p class="text-sm leading-relaxed text-muted">
-          Proven programs including Jolly Phonics, Your Baby Can Read, and Scott Foresman &amp; Harcourt.
+          Balanced education combining Scott Foresman &amp; Harcourt, Jolly Phonics, Your Baby Can Read, Arabic &amp; Quran.
         </p>
       </article>
       <article class="card-soft p-8">
-        <div class="mb-5 inline-flex size-14 items-center justify-center rounded-2xl bg-[#e8f0ff]">
-          <img src="{% static 'figma/icons/icon-005.svg' %}" alt="" class="size-7" width="28" height="28">
+        <div class="mb-5 inline-flex size-14 items-center justify-center rounded-2xl bg-[#eff6ff] text-[#3b82f6]">
+          <svg class="size-7 fill-none stroke-current stroke-2" viewBox="0 0 24 24">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          </svg>
         </div>
         <h3 class="mb-3 text-xl font-extrabold text-ink">Safe &amp; Secure</h3>
         <p class="text-sm leading-relaxed text-muted">
-          Ministry-licensed campus with dedicated staff focused on every child’s wellbeing.
+          Licensed by the Ministry of Education with strict health, safety protocols and child protection policies.
         </p>
       </article>
     </div>
@@ -125,11 +146,11 @@
 {# Why choose us #}
 <section class="bg-[#f7f8fa] py-20">
   <div class="container-site">
-    <p class="section-label mb-10 text-center text-orange">Why Choose Us</p>
+    <p class="section-label mb-3 text-center text-xs font-bold uppercase tracking-wider text-orange">WHY CHOOSE US</p>
     <div class="grid grid-cols-2 items-center gap-14">
       <div class="relative">
         <img src="{% static 'figma/images/image-003.jpg' %}" alt="Child reading in a colorful classroom nook" class="h-[520px] w-full rounded-[32px] object-cover shadow-soft" width="540" height="680">
-        <div class="absolute -bottom-8 right-6 w-[280px] overflow-hidden rounded-2xl bg-white shadow-soft">
+        <div class="absolute -bottom-8 right-6 w-[280px] overflow-hidden rounded-2xl bg-white shadow-soft border border-black/5">
           <img src="{% static 'figma/images/image-004.jpg' %}" alt="Children outdoors at school" class="h-28 w-full object-cover" width="280" height="112">
           <div class="grid grid-cols-3 gap-2 px-4 py-4 text-center">
             <div>
@@ -153,17 +174,26 @@
           Building Foundations for a <span class="text-orange">Bright Future</span>
         </h2>
         <p class="mb-8 text-base leading-relaxed text-muted">
-          Everything we do is designed to help children grow academically, socially, and emotionally —
-          with personal attention at every stage.
+          We believe every child is unique and deserves an education that nurtures their individual potential. Our holistic approach combines academic excellence with character building.
         </p>
 
         <ul class="space-y-3">
           {% for item in foundation_points %}
           <li class="card-soft flex items-center gap-4 px-5 py-4">
-            <span class="inline-flex size-10 shrink-0 items-center justify-center rounded-full bg-mint">
-              <img src="{% static 'figma/icons/icon-040.svg' %}" alt="" class="size-4" width="16" height="16">
+            <span class="inline-flex size-10 shrink-0 items-center justify-center rounded-2xl bg-[#eefaf9] text-teal">
+              {% if item.icon == 'users' %}
+                <svg class="size-5 fill-none stroke-current stroke-2" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              {% elif item.icon == 'academic' %}
+                <svg class="size-5 fill-none stroke-current stroke-2" viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              {% elif item.icon == 'book' %}
+                <svg class="size-5 fill-none stroke-current stroke-2" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+              {% elif item.icon == 'heart' %}
+                <svg class="size-5 fill-none stroke-current stroke-2" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+              {% else %}
+                <svg class="size-5 fill-none stroke-current stroke-2" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              {% endif %}
             </span>
-            <span class="text-sm font-bold text-ink">{{ item }}</span>
+            <span class="text-sm font-bold text-ink">{{ item.title }}</span>
           </li>
           {% endfor %}
         </ul>
@@ -242,21 +272,32 @@
 {# Gallery #}
 <section class="bg-white py-20">
   <div class="container-site">
-    <div class="mb-10 text-center">
-      <p class="section-label mb-3 text-teal">School Life</p>
+    <div class="mb-12 text-center">
+      <p class="section-label mb-3 text-xs font-bold uppercase tracking-wider text-teal">SCHOOL LIFE</p>
       <h2 class="text-4xl font-black tracking-tight text-ink">
         Moments from <span class="text-teal">Green Leaves</span>
       </h2>
     </div>
 
-    <div class="grid grid-cols-3 grid-rows-2 gap-4">
-      <img src="{% static 'figma/images/image-010.jpg' %}" alt="Children finger painting" class="row-span-2 h-full min-h-[420px] w-full rounded-2xl object-cover" width="480" height="600">
-      <img src="{% static 'figma/images/image-001.jpg' %}" alt="Student writing in class" class="h-[200px] w-full rounded-2xl object-cover" width="360" height="200">
-      <img src="{% static 'figma/images/image-004.jpg' %}" alt="Outdoor school activity" class="h-[200px] w-full rounded-2xl object-cover" width="360" height="200">
-      <img src="{% static 'figma/images/image-006.jpg' %}" alt="Smiling student at work" class="h-[200px] w-full rounded-2xl object-cover" width="360" height="200">
-      <img src="{% static 'figma/images/image-009.jpg' %}" alt="Hands-on learning activity" class="h-[200px] w-full rounded-2xl object-cover" width="360" height="200">
+    <div class="grid grid-cols-3 gap-6 items-start">
+      {# Column 1 #}
+      <div class="space-y-6">
+        <img src="{% static 'figma/images/image-010.jpg' %}" alt="Children finger painting" class="h-[460px] w-full rounded-[28px] object-cover shadow-soft transition hover:scale-[1.01]" width="380" height="460">
+        <img src="{% static 'figma/images/image-005.jpg' %}" alt="Children with balloons outdoor" class="h-[520px] w-full rounded-[28px] object-cover shadow-soft transition hover:scale-[1.01]" width="380" height="520">
+      </div>
+
+      {# Column 2 #}
+      <div class="space-y-6">
+        <img src="{% static 'figma/images/image-001.jpg' %}" alt="Student writing in class" class="h-[470px] w-full rounded-[28px] object-cover shadow-soft transition hover:scale-[1.01]" width="380" height="470">
+        <img src="{% static 'figma/images/image-003.jpg' %}" alt="Student writing at desk" class="h-[470px] w-full rounded-[28px] object-cover shadow-soft transition hover:scale-[1.01]" width="380" height="470">
+      </div>
+
+      {# Column 3 #}
+      <div class="space-y-6">
+        <img src="{% static 'figma/images/image-004.jpg' %}" alt="Outdoor school activity" class="h-[470px] w-full rounded-[28px] object-cover shadow-soft transition hover:scale-[1.01]" width="380" height="470">
+        <img src="{% static 'figma/images/image-006.jpg' %}" alt="Smiling students with learning activity" class="h-[470px] w-full rounded-[28px] object-cover shadow-soft transition hover:scale-[1.01]" width="380" height="470">
+      </div>
     </div>
-    <img src="{% static 'figma/images/image-005.jpg' %}" alt="Children celebrating with balloons" class="mt-4 h-[260px] w-full rounded-2xl object-cover" width="1200" height="260">
   </div>
 </section>
 
